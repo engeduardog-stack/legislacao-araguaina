@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "78"
 paginas_pdf: "9-9"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 78. É parte integrante do Subsistema de Informações

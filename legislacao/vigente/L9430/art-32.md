@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "32"
 paginas_pdf: "11-12"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 32. A suspensão da imunidade tributária, em virtude de falta de observância de requisitos legais, deve ser

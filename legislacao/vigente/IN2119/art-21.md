@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "21"
 paginas_pdf: "3-4"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 21. Impede a inscrição no CNPJ:

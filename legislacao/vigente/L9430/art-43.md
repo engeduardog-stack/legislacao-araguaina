@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "43"
 paginas_pdf: "15-15"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 43. Poderá ser formalizada exigência de crédito tributário correspondente exclusivamente a multa ou a juros de

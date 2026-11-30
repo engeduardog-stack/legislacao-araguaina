@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "25"
 paginas_pdf: "22-22"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 25, inciso II, da Lei nº 8.666/93, para capacitação dos servidores

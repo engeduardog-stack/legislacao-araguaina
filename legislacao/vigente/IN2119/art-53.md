@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "53"
 paginas_pdf: "9-10"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 53. Para fins do disposto nesta Instrução Normativa, considera-se beneficiário final:

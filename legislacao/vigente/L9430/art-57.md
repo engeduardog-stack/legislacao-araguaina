@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "57"
 paginas_pdf: "19-19"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 57. As Associações de Poupança e Empréstimo pagarão o imposto de renda correspondente aos rendimentos e

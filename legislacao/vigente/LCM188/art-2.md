@@ -4,7 +4,7 @@ sigla: LCM188
 artigo: "2"
 paginas_pdf: "1-2"
 situacao: vigente, altera a Lei 2.495. Parcialmente alterada pela LCM 211/2025
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 2° Fica permitida a renovação e regularização de licenças para as atividades

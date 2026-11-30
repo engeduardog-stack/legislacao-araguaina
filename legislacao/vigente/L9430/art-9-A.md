@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "9-A"
 paginas_pdf: "4-5"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 9º-A. Na hipótese de inadimplência do débito, as exigências de judicialização de que tratam a alínea c do inciso II

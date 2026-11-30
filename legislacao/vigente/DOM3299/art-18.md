@@ -4,7 +4,7 @@ sigla: DOM3299
 artigo: "18"
 paginas_pdf: "8-8"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 18. Os conselheiros, sempre que entenderem necessário, terão acesso

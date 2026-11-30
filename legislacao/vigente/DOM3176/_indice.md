@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Diario Oficial 3176 de 12-12-2024 - publicacao da LC 188-2024.pdf"
 paginas: 11
 artigos: 64
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # DOM 3.176, 12/12/2024 (publicação da LC 188/2024) (DOM3176)

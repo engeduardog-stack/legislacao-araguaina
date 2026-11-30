@@ -4,7 +4,7 @@ sigla: DOM3264
 artigo: "2"
 paginas_pdf: "18-19"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 2º. Esta Portaria entra em vigor na data de sua publicação.

@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "86"
 paginas_pdf: "29-29"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 86. Nos casos de pagamento de contraprestação de arrendamento mercantil, do tipo financeiro, a beneficiária

@@ -4,7 +4,7 @@ sigla: DOM3299
 artigo: "19"
 paginas_pdf: "8-9"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 19. Esta lei entrará em vigor na data de sua publicação.

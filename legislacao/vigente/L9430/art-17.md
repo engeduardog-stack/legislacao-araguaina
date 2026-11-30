@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "17"
 paginas_pdf: "7-7"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 17. Serão computados na determinação do lucro real e na base de cálculo da Contribuição Social sobre o Lucro

@@ -4,7 +4,7 @@ sigla: DOM3264
 artigo: "3"
 paginas_pdf: "17-17"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 3º- São atribuições a serem realizadas na fiscalização contratual:

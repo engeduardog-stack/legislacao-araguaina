@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "58"
 paginas_pdf: "13-14"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 58. Ficam revogados:

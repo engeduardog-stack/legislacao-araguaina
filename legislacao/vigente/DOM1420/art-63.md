@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "63"
 paginas_pdf: "8-8"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art.63. Regulamentação específica definirá os empreendimentos

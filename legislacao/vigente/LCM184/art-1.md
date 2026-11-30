@@ -4,7 +4,7 @@ sigla: LCM184
 artigo: "1"
 paginas_pdf: "1-1"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 1º   O art. 2º da Lei nº 3.084, de 13 de julho de 2018, que dispõe sobre a criação do

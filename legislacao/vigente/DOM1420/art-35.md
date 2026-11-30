@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "35"
 paginas_pdf: "4-4"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 35. As zonas de uso e ocupação do solo referidas no inciso

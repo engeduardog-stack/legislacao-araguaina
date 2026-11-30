@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "45"
 paginas_pdf: "5-6"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 45. A densidade populacional é a relação entre o tamanho

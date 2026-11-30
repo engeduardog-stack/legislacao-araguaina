@@ -4,7 +4,7 @@ sigla: PD051
 artigo: "23"
 paginas_pdf: "9-9"
 situacao: vigente. Texto do portal é do projeto, sem promulgação; texto oficial publicado no DOM1420. Alterações diretas não localizadas; ver LCM062 (art. 52) e LCM184 (Anexo VII)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 23. A ocupação do solo rural ou urbano na faixa marginal de cursos d’água

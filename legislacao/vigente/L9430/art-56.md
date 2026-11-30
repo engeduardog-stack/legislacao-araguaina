@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "56"
 paginas_pdf: "18-18"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 56. As sociedades civis de prestação de serviços de profissão legalmente regulamentada passam a contribuir

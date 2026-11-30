@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "59"
 paginas_pdf: "19-19"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art.  59.  Considera-se, também, como atividade rural o cultivo de florestas que se destinem ao corte para

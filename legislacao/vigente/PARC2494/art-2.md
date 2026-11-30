@@ -4,7 +4,7 @@ sigla: PARC2494
 artigo: "2"
 paginas_pdf: "2-2"
 situacao: vigente COM ALTERAÇÕES, texto aqui é o ORIGINAL (anteprojeto do portal), NÃO consolidado. Art. 25 alterado pelas Leis 2.692/2010 e 2.726/2011; ver LCM006/2013
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 2°. Os parcelamentos para fins urbanos só poderão ser aprovados se

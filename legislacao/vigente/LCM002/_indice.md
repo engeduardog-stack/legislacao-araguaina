@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Lei Complementar Municipal 002-2010 - altera Lei 2495 (art. 10).pdf"
 paginas: 3
 artigos: 5
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # LCM 002/2010 (altera a Lei 2.495, art. 10) (LCM002)

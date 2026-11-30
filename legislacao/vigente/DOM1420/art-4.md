@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "4"
 paginas_pdf: "13-13"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 4º - Esta Lei entra em vigor na data de sua publicação,

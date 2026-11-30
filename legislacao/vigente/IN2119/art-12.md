@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "12"
 paginas_pdf: "2-2"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 12. As solicitações dos atos cadastrais no CNPJ devem ser realizadas no endereço eletrônico da página de Empresas e Negócios do Governo

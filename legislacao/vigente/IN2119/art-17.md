@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "17"
 paginas_pdf: "3-3"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 17. A solicitação de inscrição no CNPJ de entidade domiciliada no País deve ser feita com observância do disposto nos arts. 12 a 14, inclusive

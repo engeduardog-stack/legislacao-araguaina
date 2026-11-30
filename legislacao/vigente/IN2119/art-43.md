@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "43"
 paginas_pdf: "8-8"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 43. No caso de entidade inexistente de fato, nos termos do art. 38, caput, inciso III, ou que tenha, em tese, praticado pelo menos um dos ilícitos previstos no

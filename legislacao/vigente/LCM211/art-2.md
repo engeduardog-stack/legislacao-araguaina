@@ -4,7 +4,7 @@ sigla: LCM211
 artigo: "2"
 paginas_pdf: "2-2"
 situacao: vigente, redação mais recente do art. 10, I e II da Lei 2.495 (25/06/2025)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 2º Fica permitida a renovação e regularização das licenças para as atividades

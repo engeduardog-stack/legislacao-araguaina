@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "84"
 paginas_pdf: "9-9"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 84. O Poder Executivo Municipal, com base nesta Lei

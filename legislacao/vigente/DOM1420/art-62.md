@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "62"
 paginas_pdf: "7-8"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art.62. O Estudo de Impacto de Vizinhança - EIV é o instrumento

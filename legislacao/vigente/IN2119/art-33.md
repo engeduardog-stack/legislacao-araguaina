@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "33"
 paginas_pdf: "5-6"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 33. No caso de entidade com registro cancelado, cabe ao Auditor-Fiscal da Receita Federal do Brasil emitir ADE publicado no site da RFB na

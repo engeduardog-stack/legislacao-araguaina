@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "3"
 paginas_pdf: "15-22"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 3º - Esta portaria entra em vigor na data de sua publicação.

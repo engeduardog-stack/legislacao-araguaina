@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "55-E"
 paginas_pdf: "13-13"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 55-E. A comprovação da apresentação do e-BEF pelas entidades obrigadas será exigida sempre que a lei determinar a comprovação da

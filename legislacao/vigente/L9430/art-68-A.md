@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "68-A"
 paginas_pdf: "21-21"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 68-A.  O Poder Executivo poderá elevar para até R$ 100,00 (cem reais) os limites e valores de que tratam os arts.

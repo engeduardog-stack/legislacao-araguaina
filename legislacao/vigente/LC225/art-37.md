@@ -4,7 +4,7 @@ sigla: LC225
 artigo: "37"
 paginas_pdf: "15-16"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 37. Compete à RFB, no âmbito do Programa OEA:

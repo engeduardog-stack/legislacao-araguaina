@@ -4,7 +4,7 @@ sigla: LCM211
 artigo: "3"
 paginas_pdf: "2-7"
 situacao: vigente, redação mais recente do art. 10, I e II da Lei 2.495 (25/06/2025)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 3º Fica alterada o Quadro I do Anexo I – Atividades por Categoria da Lei 2495 de

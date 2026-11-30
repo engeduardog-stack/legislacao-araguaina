@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "13"
 paginas_pdf: "2-2"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 13. O Poder Executivo promoverá estudos e respectivas

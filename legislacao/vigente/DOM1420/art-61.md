@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "61"
 paginas_pdf: "7-7"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 61.O Poder Executivo exigirá do proprietário do solo urbano

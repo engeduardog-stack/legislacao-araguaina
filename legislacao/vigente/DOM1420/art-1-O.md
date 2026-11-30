@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "1-O"
 paginas_pdf: "11-11"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 1º - O inciso II, do artigo 10, da Lei Complementar nº 009,

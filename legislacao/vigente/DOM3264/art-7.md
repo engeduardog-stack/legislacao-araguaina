@@ -4,7 +4,7 @@ sigla: DOM3264
 artigo: "7"
 paginas_pdf: "5-5"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 7. DA COMISSÃO JULGADORA DO EDITAL

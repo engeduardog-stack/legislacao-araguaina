@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "76"
 paginas_pdf: "26-26"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 76. Fica o Poder Executivo autorizado a alterar as competências relativas às matérias objeto de julgamento pelas

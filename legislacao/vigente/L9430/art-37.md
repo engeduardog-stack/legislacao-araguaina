@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "37"
 paginas_pdf: "13-13"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 37. Os comprovantes da escrituração da pessoa jurídica, relativos a fatos que repercutam em lançamentos

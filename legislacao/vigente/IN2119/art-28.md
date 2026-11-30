@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "28"
 paginas_pdf: "5-5"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 28. A inscrição será realizada de ofício quando constatados, no curso do procedimento fiscal:

@@ -4,7 +4,7 @@ sigla: PARC2494
 artigo: "28"
 paginas_pdf: "9-10"
 situacao: vigente COM ALTERAÇÕES, texto aqui é o ORIGINAL (anteprojeto do portal), NÃO consolidado. Art. 25 alterado pelas Leis 2.692/2010 e 2.726/2011; ver LCM006/2013
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 28.  As vias de circulação terão suas dimensões mínimas estabelecidas

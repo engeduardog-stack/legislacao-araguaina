@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "7"
 paginas_pdf: "2-2"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 7º Considera-se unidade cadastradora do CNPJ aquela competente para deferir atos cadastrais das entidades e realizar atos de ofício no

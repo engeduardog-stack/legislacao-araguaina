@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Lei Complementar Municipal 211-2025 - altera Lei 2495, LC 002-2010 e LC 188-2024.pdf"
 paginas: 7
 artigos: 4
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # LCM 211/2025 (altera Lei 2.495, LC 002/2010 e LC 188/2024) (LCM211)

@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "41"
 paginas_pdf: "14-14"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 41. A omissão de receita poderá, também, ser determinada a partir de levantamento por espécie das quantidades

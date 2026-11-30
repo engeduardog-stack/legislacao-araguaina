@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "15"
 paginas_pdf: "3-3"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 15. A construção ou reforma das calçadas obedecerá ao

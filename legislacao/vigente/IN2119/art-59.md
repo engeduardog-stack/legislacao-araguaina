@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "59"
 paginas_pdf: "14-15"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 59. Esta Instrução Normativa será publicada no Diário Oficial da União e entrará em vigor em 1º de janeiro de 2023.

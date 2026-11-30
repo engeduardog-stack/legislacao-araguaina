@@ -4,7 +4,7 @@ sigla: LCM062
 artigo: "9"
 paginas_pdf: "3-4"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 9º Será aplicada a Outorga Onerosa de Alteração de Uso, atendido o disposto

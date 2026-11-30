@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "48"
 paginas_pdf: "16-17"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 48.  No âmbito da Secretaria da Receita Federal, os processos administrativos de consulta serão solucionados

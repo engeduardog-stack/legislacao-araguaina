@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "55-A"
 paginas_pdf: "12-13"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 55-A. As entidades obrigadas à prestação de informação sobre seus beneficiários finais deverão apresentar o Formulário Digital de

@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Diario Oficial 3264 de 05-05-2025 - publicacao da LC 203-2025.pdf"
 paginas: 19
 artigos: 48
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # DOM 3.264, 05/05/2025 (publicação da LC 203/2025) (DOM3264)

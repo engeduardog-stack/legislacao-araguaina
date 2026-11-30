@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "73"
 paginas_pdf: "22-23"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 73.  A restituição e o ressarcimento de tributos administrados pela Secretaria da Receita Federal do Brasil ou a

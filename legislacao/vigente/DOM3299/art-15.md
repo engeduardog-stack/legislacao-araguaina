@@ -4,7 +4,7 @@ sigla: DOM3299
 artigo: "15"
 paginas_pdf: "8-8"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 15. As deliberações do Conselho Municipal da Habitação serão

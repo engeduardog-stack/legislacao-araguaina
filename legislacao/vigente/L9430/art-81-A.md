@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "81-A"
 paginas_pdf: "28-28"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 81-A. As inscrições no CNPJ serão declaradas baixadas após 180 (cento e oitenta) dias contados da declaração

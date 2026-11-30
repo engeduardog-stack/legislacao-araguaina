@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "25"
 paginas_pdf: "4-5"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 25. A entidade, cuja natureza jurídica esteja relacionada no Anexo V, que estiver com seu QSA desatualizado fica impedida de baixar sua

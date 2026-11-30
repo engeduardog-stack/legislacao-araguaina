@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "50"
 paginas_pdf: "9-9"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 50. Sem prejuízo das sanções previstas na legislação, a entidade cuja inscrição tenha sido baixada no CNPJ, fica impedida, a partir da data da

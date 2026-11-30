@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "50"
 paginas_pdf: "17-18"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 50. Aplicam-se aos processos de consulta relativos à classificação de mercadorias as disposições dos arts. 46 a

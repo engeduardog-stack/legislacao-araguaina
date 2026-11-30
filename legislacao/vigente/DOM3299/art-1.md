@@ -4,7 +4,7 @@ sigla: DOM3299
 artigo: "1"
 paginas_pdf: "36-36"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 1º Designar os servidores para, sem prejuízo de suas atribuições

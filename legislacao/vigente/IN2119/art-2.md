@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "2"
 paginas_pdf: "1-1"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 2º O CNPJ é administrado pela RFB e compreende os dados e as informações relativas a empresários, pessoas jurídicas e equiparadas, além

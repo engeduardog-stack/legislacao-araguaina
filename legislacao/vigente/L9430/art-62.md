@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "62"
 paginas_pdf: "20-20"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 62. Os juros a que se referem o inciso III do art. 14 e o art. 16, ambos da Lei nº 9.250, de 26 de dezembro de

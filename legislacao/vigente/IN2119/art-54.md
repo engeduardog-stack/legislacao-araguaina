@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "54"
 paginas_pdf: "10-11"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 54. São obrigadas a prestar informações sobre beneficiários finais as sociedades civis e comerciais, associações, cooperativas e fundações,

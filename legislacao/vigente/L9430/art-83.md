@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "83"
 paginas_pdf: "28-29"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 83.  A representação fiscal para fins penais relativa aos crimes contra a ordem tributária previstos nos arts. 1o e 2o

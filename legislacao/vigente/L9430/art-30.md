@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "30"
 paginas_pdf: "11-11"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 30. A pessoa jurídica que houver optado pela pagamento do imposto de renda na forma do art. 2º fica, também,

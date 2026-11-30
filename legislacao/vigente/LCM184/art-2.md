@@ -4,7 +4,7 @@ sigla: LCM184
 artigo: "2"
 paginas_pdf: "2-2"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 2º Esta Lei entra em vigor a partir de sua publicação, revogadas as disposições em

@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "31"
 paginas_pdf: "5-5"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 31. Pode ser baixada de ofício a inscrição no CNPJ da entidade:

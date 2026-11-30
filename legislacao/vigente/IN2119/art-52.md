@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "52"
 paginas_pdf: "9-9"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 52. A cobrança administrativa e o encaminhamento, para fins de inscrição da dívida e execução fiscal, de créditos tributários relativos à

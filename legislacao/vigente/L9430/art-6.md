@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "6"
 paginas_pdf: "2-3"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 6º O imposto devido, apurado na forma do art. 2º, deverá ser pago até o último dia útil do mês subseqüente

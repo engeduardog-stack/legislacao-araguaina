@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "68"
 paginas_pdf: "21-21"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 68. É vedada a utilização de Documento de Arrecadação de Receitas Federais para o pagamento de tributos e

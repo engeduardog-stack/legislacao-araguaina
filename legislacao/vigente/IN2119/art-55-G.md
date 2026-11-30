@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "55-G"
 paginas_pdf: "13-13"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 55-G. Deverão apresentar o e-BEF conforme as etapas constantes do Anexo XVI:

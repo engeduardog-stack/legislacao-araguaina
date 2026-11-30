@@ -4,7 +4,7 @@ sigla: LUOS2495
 artigo: "31"
 paginas_pdf: "12-22"
 situacao: vigente COM ALTERAÇÕES, texto aqui é o ORIGINAL (anteprojeto do portal), NÃO consolidado. Art. 10, I e II: redação dada pelas LCM 188/2024 e 211/2025; ver também LCM002/2010, LCM006/2013 e LCM203/2025 (art. 21-B). Ler as leis alteradoras antes de citar
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 31. Fica revogada a Lei 1.573 de 18 de julho 1995.

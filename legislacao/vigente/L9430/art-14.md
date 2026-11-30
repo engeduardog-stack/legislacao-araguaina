@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "14"
 paginas_pdf: "6-6"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 14. A partir do ano-calendário de 1997, ficam revogadas as normas previstas no art. 43 da Lei nº 8.981, de 20 de

@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "20"
 paginas_pdf: "3-3"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 20. A inscrição no CNPJ de entidade domiciliada no exterior não enquadrada no disposto nos arts. 18 e 19 deve ocorrer na forma prevista nos

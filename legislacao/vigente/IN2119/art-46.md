@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "46"
 paginas_pdf: "8-8"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 46. No caso de entidade suspensa por, no mínimo, 1 (um) ano, cabe ao Auditor-Fiscal da Receita Federal do Brasil declarar a inaptidão de sua

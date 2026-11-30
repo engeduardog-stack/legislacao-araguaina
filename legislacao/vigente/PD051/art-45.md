@@ -4,7 +4,7 @@ sigla: PD051
 artigo: "45"
 paginas_pdf: "16-16"
 situacao: vigente. Texto do portal é do projeto, sem promulgação; texto oficial publicado no DOM1420. Alterações diretas não localizadas; ver LCM062 (art. 52) e LCM184 (Anexo VII)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 45. A densidade populacional é a relação entre o tamanho da área parcelada e

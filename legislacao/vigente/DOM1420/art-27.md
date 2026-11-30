@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "27"
 paginas_pdf: "4-4"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 27. A Macrozona Rural de Uso Diversificado – MRUD

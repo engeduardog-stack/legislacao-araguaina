@@ -4,7 +4,7 @@ sigla: CGSN140
 artigo: "61"
 paginas_pdf: "49-50"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 61. A ME ou a EPP optante pelo Simples Nacional não poderá consignar no documento

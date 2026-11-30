@@ -4,7 +4,7 @@ sigla: PD051
 artigo: "31"
 paginas_pdf: "11-12"
 situacao: vigente. Texto do portal é do projeto, sem promulgação; texto oficial publicado no DOM1420. Alterações diretas não localizadas; ver LCM062 (art. 52) e LCM184 (Anexo VII)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 31. A Macrozona Rural de Interesse Ambiental – MRIA é composta por parte da

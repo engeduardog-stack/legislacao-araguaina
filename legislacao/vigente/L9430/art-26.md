@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "26"
 paginas_pdf: "9-10"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 26. A opção pela tributação com base no lucro presumido será aplicada em relação a todo o período de atividade

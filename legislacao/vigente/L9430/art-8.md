@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "8"
 paginas_pdf: "3-3"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 8º As pessoas jurídicas, mesmo as que não tenham optado pela forma de pagamento do art. 2º, deverão calcular

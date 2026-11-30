@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "75"
 paginas_pdf: "26-26"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 75. A partir de 1º de janeiro de 1997, a atualização do valor da Unidade Fiscal de Referência - UFIR, de que trata

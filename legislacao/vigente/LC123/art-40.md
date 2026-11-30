@@ -4,7 +4,7 @@ sigla: LC123
 artigo: "40"
 paginas_pdf: "46-46"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 40. As consultas relativas ao Simples Nacional serão solucionadas pela Secretaria da Receita Federal,

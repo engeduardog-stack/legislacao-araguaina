@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "15"
 paginas_pdf: "3-3"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 15. Não se aplica o disposto no art. 13 e no art. 14, em razão do trâmite especial e simplificado do processo de sua formalização e legalização:

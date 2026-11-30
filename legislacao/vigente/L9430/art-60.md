@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "60"
 paginas_pdf: "19-19"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 60. As entidades submetidas aos regimes de liquidação extrajudicial e de falência sujeitam-se às normas de

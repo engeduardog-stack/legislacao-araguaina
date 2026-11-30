@@ -4,7 +4,7 @@ sigla: DOM3176
 artigo: "16-B"
 paginas_pdf: "2-3"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 16-B Fica concedido, pelo período de 04 (quatro) anos,

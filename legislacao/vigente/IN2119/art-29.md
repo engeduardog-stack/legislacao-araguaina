@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "29"
 paginas_pdf: "5-5"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 29. Verificada divergência entre situação de fato e dado cadastral constante de ato de constituição, de alteração ou de extinção, a entidade

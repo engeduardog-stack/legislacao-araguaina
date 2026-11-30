@@ -4,7 +4,7 @@ sigla: LUOS2495
 artigo: "17"
 paginas_pdf: "8-8"
 situacao: vigente COM ALTERAÇÕES, texto aqui é o ORIGINAL (anteprojeto do portal), NÃO consolidado. Art. 10, I e II: redação dada pelas LCM 188/2024 e 211/2025; ver também LCM002/2010, LCM006/2013 e LCM203/2025 (art. 21-B). Ler as leis alteradoras antes de citar
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 17. A Macrozona Urbana 8 - MU 8, área de uso agro-

@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "47"
 paginas_pdf: "8-8"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 47. Nos casos em que houver declaração de inaptidão por mais de um motivo, a entidade terá sua inscrição restabelecida depois da

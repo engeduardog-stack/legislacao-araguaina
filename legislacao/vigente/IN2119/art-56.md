@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "56"
 paginas_pdf: "13-13"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 56. As entidades domiciliadas no País ou no exterior que não atendam ao disposto nos arts. 54 ou 55 e não apresentem o e-BEF na forma

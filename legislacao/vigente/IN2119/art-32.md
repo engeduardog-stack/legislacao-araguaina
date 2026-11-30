@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "32"
 paginas_pdf: "5-5"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 32. No caso de entidade inapta a que se refere o inciso I do caput do art. 31, cabe ao Auditor-Fiscal da Receita Federal do Brasil emitir ADE,

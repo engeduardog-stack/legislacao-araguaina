@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "71"
 paginas_pdf: "22-22"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 71. Sem prejuízo do disposto no art. 74 da Lei nº 8.981, de 20 de janeiro de 1995, os ganhos auferidos por

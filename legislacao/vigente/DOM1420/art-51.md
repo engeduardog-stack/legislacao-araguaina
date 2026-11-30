@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "51"
 paginas_pdf: "6-6"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 51.O Poder Público Municipal, de acordo com a legislação

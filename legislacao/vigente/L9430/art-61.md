@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "61"
 paginas_pdf: "19-20"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 61. Os débitos para com a União, decorrentes de tributos e contribuições administrados pela Secretaria da

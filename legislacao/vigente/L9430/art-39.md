@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "39"
 paginas_pdf: "14-14"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 39.                         (Revogado pela Lei nº 9.532, de 1997)

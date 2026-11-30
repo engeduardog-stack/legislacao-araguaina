@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "84"
 paginas_pdf: "29-29"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 84. Nos casos de incorporação, fusão ou cisão de empresa incluída no Programa Nacional de Desestatização,

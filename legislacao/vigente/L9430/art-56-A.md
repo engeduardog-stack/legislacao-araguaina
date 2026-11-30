@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "56-A"
 paginas_pdf: "18-19"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 56-A. A entidade privada de abrangência nacional e sem fins lucrativos, constituída pela conjunto das cooperativas

@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "66"
 paginas_pdf: "21-21"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 66. As cooperativas que se dedicam a vendas em comum, referidas no art. 82 da Lei nº 5.764, de 16 de

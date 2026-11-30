@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "69"
 paginas_pdf: "21-22"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 69. É responsável pela retenção e recolhimento do imposto de renda na fonte, incidente sobre os rendimentos

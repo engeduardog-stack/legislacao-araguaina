@@ -4,7 +4,7 @@ sigla: DEC046
 artigo: "29"
 paginas_pdf: "4-4"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 29. São responsáveis pelo pagamento do ISSQN as

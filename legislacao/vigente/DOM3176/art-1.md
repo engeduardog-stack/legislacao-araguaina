@@ -4,7 +4,7 @@ sigla: DOM3176
 artigo: "1"
 paginas_pdf: "11-11"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 1º - RATIFICAR a inexigibilidade de licitação, com fundamento no art. 74,

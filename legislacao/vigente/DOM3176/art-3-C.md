@@ -4,7 +4,7 @@ sigla: DOM3176
 artigo: "3-C"
 paginas_pdf: "4-4"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 3°-C. Fica reservado ao Fisco Municipal a partir da

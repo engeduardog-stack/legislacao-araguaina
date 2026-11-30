@@ -4,7 +4,7 @@ sigla: DOM3176
 artigo: "2"
 paginas_pdf: "11-11"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 2º - Esta portaria entra em vigor na data de sua publicação, revogadas

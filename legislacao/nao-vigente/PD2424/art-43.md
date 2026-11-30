@@ -4,7 +4,7 @@ sigla: PD2424
 artigo: "43"
 paginas_pdf: "11-12"
 situacao: REVOGADA pela LC 051/2017 (art. 87, DOM 1.420, 03/10/2017). Só para fatos anteriores a 03/10/2017
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 43. Caberá a aplicação da Outorga Onerosa do Direito de Construir

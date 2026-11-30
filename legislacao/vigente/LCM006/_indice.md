@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Lei Complementar Municipal 006-2013 - loteamento fechado, altera Leis 2494 e 2495.pdf"
 paginas: 6
 artigos: 0
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # LCM 006/2013 (loteamento fechado; altera Leis 2.494 e 2.495) (LCM006)

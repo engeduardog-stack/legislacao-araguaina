@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "27"
 paginas_pdf: "10-10"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 27. O lucro arbitrado será o montante determinado pela soma das seguintes parcelas:

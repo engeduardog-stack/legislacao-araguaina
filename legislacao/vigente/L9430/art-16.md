@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "16"
 paginas_pdf: "6-7"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 16. Sem prejuízo do disposto nos arts. 25, 26 e 27 da Lei nº 9.249, de 26 de dezembro de 1995, os lucros

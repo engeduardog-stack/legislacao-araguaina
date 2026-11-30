@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "1"
 paginas_pdf: "1-1"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 1º A partir do ano-calendário de 1997, o imposto de renda das pessoas jurídicas será determinado com base no

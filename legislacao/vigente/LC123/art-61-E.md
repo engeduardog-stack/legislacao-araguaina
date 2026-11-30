@@ -4,7 +4,7 @@ sigla: LC123
 artigo: "61-E"
 paginas_pdf: "55-55"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 61-E. É autorizada a constituição de sociedade de garantia solidária (SGS), sob a forma de sociedade

@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Instrução Normativa RFB 2119-2022 - CNPJ (compilada, vigente em 24-11-2026).pdf"
 paginas: 15
 artigos: 71
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # IN RFB 2.119/2022 (CNPJ; compilada em 24/11/2026, texto da API do Normas da RFB) (IN2119)

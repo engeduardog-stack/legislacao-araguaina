@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "5"
 paginas_pdf: "2-2"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 5º O imposto de renda devido, apurado na forma do art. 1º, será pago em quota única, até o último dia útil do

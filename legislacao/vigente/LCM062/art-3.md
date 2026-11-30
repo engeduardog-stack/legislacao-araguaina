@@ -4,7 +4,7 @@ sigla: LCM062
 artigo: "3"
 paginas_pdf: "1-2"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 3º Para efeito de cálculo do valor da outorga onerosa, será aplicada a fórmula:

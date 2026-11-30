@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "24"
 paginas_pdf: "4-4"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 24. A baixa da inscrição no CNPJ da entidade ou do estabelecimento filial deve ser solicitada, de forma imediata, na ocorrência das seguintes

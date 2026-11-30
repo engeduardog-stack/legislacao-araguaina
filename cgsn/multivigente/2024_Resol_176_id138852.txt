@@ -5,6 +5,7 @@ https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138852
 
 [Alterado(a) pelo(a) Resolução CGSN nº 181, de 26 de setembro de 2025]
 [Alterado(a) pelo(a) Resolução CGSN nº 193, de 4 de agosto de 2026]
+[Alterado(a) pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026]
 Aprova o Regimento Interno do Comitê Gestor do Simples Nacional de que trata o inciso I do caput do art. 2º da Lei Complementar nº 123, de 14 de dezembro de 2006.
 O COMITÊ GESTOR DO SIMPLES NACIONAL, no uso da atribuição que lhe conferem o § 4º do art. 2º da Lei Complementar nº 123, de 14 de dezembro de 2006, e o inciso II do art. 3º do Decreto nº 6.038, de 7 de fevereiro de 2007, e tendo em vista a deliberação da 67ª Reunião do CGSN, ocorrida em 19 de junho de 2024, resolve:
 Art. 1º Fica aprovado o Regimento Interno do Comitê Gestor do Simples Nacional - CGSN, na forma do Anexo Único.
@@ -56,7 +57,10 @@ b) comunicar aos membros do CGSN a data, a hora e o local de cada reunião, com 
 c) representar o CGSN, podendo delegar essa competência a um dos membros titulares;
 d) assinar os atos relativos ao exercício das competências do Comitê;
 e) solicitar, aos órgãos pertinentes, informações a respeito de matérias sob exame do CGSN; e
+e) solicitar, aos órgãos pertinentes, informações a respeito de matérias sob exame do CGSN; [Redação dada pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
 f) acompanhar as ações relativas à execução das deliberações do CGSN;
+f) acompanhar as ações relativas à execução das deliberações do CGSN; e [Redação dada pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+g) aprovar as Notas Técnicas e Notas Técnicas Conjuntas de que trata o art. 19, §3º; [Incluído(a) pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
 II - ao Vice-Presidente, ou ao membro titular de que trata o art. 5º, assistir o Presidente do CGSN no desempenho de suas atribuições, e substituí-lo em suas ausências e impedimentos;
 III - aos membros titulares do CGSN:
 a) apresentar proposições e apreciar e relatar matérias de competência do CGSN;
@@ -154,6 +158,13 @@ II - coordenar estudos relacionados a propostas de atos normativos;
 III - elaborar minutas de atos normativos; e
 IV - auxiliar a Equipe Nacional de Integração das Administrações Tributárias no exercício de suas atribuições.
 § 2º O Secretário-Executivo do CGSN poderá instituir grupos técnicos de trabalho, para os quais poderão ser convidados representantes de órgãos e de entidades, públicas ou privadas, observadas as competências da Secretaria-Executiva estabelecidas pelo art. 17. [Incluído(a) pelo(a) Resolução CGSN nº 193, de 4 de agosto de 2026] (vigência desde 10/08/2026)
+§ 3º O Secretário-Executivo do CGSN, ouvida a Equipe Nacional de Integração das Administrações Tributárias, poderá submeter à aprovação do Presidente do CGSN Nota Técnica ou Nota Técnica Conjunta, de natureza exclusivamente técnica e operacional, destinada à implementação, à integração, à interoperabilidade, à padronização ou à operacionalização de documentos fiscais, cadastros, declarações, serviços eletrônicos, sistemas, plataformas digitais ou outras soluções tecnológicas que produzam impacto operacional ou informacional sobre os optantes pelo Simples Nacional. [Incluído(a) pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+§ 4º Os atos de que trata o § 3º limitar-se-ão à implementação técnica de normas, critérios, condições, fórmulas, procedimentos e tratamentos previamente estabelecidos em lei, regulamento ou ato do órgão competente. [Incluído(a) pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+§ 5º Para fins do § 3º deste artigo e da alínea g, inciso I, do art. 8º deste Regimento Interno: [Incluído(a) pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+I - Nota Técnica é o instrumento destinado a formalizar manifestação técnica do CGSN sobre matéria compreendida no § 3º; e [Incluído(a) pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+II - Nota Técnica Conjunta é o instrumento firmado pelo CGSN em conjunto com autoridade competente de outro órgão ou entidade pública, sobre matéria técnica ou operacional de interesse comum. [Incluído(a) pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+§ 6º As notas e os atos técnicos de que trata este artigo não poderão instituir, modificar ou extinguir direitos, obrigações tributárias ou acessórias, critérios de incidência, hipóteses de crédito, penalidades, procedimentos de fiscalização ou quaisquer outras matérias sujeitas à disciplina legal, regulamentar ou à deliberação do CGSN. [Incluído(a) pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+§ 7º As Notas Técnicas e as Notas Técnicas Conjuntas serão numeradas em série própria e divulgadas no Portal do Simples Nacional, sem prejuízo de sua divulgação pelos demais órgãos ou entidades signatários, quando for o caso. [Incluído(a) pelo(a) Resolução CGSN nº 197, de 16 de novembro de 2026] (vigência desde 24/11/2026)
 CAPÍTULO VI
 DOS GRUPOS TÉCNICOS E DA EQUIPE NACIONAL DE INTEGRAÇÃO DAS ADMINISTRAÇÕES TRIBUTÁRIAS
 Art. 20. O CGSN poderá instituir:

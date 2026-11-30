@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "39"
 paginas_pdf: "7-7"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 39 Cabe ao Auditor-Fiscal da Receita Federal do Brasil emitir ADE de declaração de inaptidão, publicado no site da RFB na internet ou,

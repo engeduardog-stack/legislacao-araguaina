@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Lei Complementar Municipal 184-2024 - Via Lago (Lei 3084-2018, cita Anexo VII do Plano Diretor).pdf"
 paginas: 2
 artigos: 3
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # LCM 184/2024 (Via Lago, Lei 3.084/2018) (LCM184)

@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "7"
 paginas_pdf: "3-3"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 7º Alternativamente ao disposto no art. 40 da Lei nº 8.981, de 20 de janeiro de 1995, com as alterações da Lei nº

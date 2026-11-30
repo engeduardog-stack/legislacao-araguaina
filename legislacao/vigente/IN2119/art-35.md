@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "35"
 paginas_pdf: "6-6"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 35. O representante perante o CNPJ ou integrante de QSA de entidade inscrita no CNPJ, que alegue falsidade ou simulação de sua

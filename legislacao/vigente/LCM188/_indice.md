@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Lei Complementar Municipal 188-2024 - altera Lei 2495 (art. 10, Anexo I).pdf"
 paginas: 7
 artigos: 4
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # LCM 188/2024 (altera Lei 2.495, art. 10 e Anexo I) (LCM188)

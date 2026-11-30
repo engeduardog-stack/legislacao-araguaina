@@ -4,7 +4,7 @@ sigla: PD2424
 artigo: "27"
 paginas_pdf: "7-7"
 situacao: REVOGADA pela LC 051/2017 (art. 87, DOM 1.420, 03/10/2017). Só para fatos anteriores a 03/10/2017
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 27. O sistema viário urbano, formado pela vias existentes e pelas

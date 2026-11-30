@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Lei Complementar Municipal 051-2017 - Plano Diretor (portal, texto do projeto).pdf"
 paginas: 40
 artigos: 87
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # Plano Diretor de Araguaína (LC 051/2017; texto do portal, projeto) (PD051)

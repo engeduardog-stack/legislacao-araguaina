@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "49"
 paginas_pdf: "17-17"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 49. Não se aplicam aos processos de consulta no âmbito da Secretaria da Receita Federal as disposições dos

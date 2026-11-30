@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "24-A"
 paginas_pdf: "8-8"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 24-A. As disposições previstas nos arts. 1º a 37 da lei decorrente da conversão da Medida Provisória nº 1.152,

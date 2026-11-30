@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "42"
 paginas_pdf: "14-15"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 42. Caracterizam-se também omissão de receita ou de rendimento os valores creditados em conta de depósito

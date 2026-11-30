@@ -4,7 +4,7 @@ sigla: DOM1420
 artigo: "6-A"
 paginas_pdf: "12-12"
 situacao: publicação oficial da LC 051/2017 (Plano Diretor), vigente
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 6º - A Escritura Pública de Doação deverá conter todos os

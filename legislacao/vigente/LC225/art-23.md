@@ -4,7 +4,7 @@ sigla: LC225
 artigo: "23"
 paginas_pdf: "11-11"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 23. Compete aos contribuintes que aderirem ao Confia:     Vigência

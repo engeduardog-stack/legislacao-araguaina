@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "28"
 paginas_pdf: "10-10"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 28.  Aplicam-se à apuração da base de cálculo e ao pagamento da contribuição social sobre o lucro líquido as

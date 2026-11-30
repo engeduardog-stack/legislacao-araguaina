@@ -4,7 +4,7 @@ sigla: LCM188
 artigo: "3"
 paginas_pdf: "2-7"
 situacao: vigente, altera a Lei 2.495. Parcialmente alterada pela LCM 211/2025
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 3° Fica alterada o Quadro I do Anexo I – Atividades por Categoria da Lei 2495 de 28

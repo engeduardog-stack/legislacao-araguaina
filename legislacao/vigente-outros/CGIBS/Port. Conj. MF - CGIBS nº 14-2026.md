@@ -5,7 +5,7 @@ grupo: legislacao-vigente-outros
 origem: "LEGISLAÇÕES ATUALIZADAS\CGIBS\Port. Conj. MF - CGIBS nº 14-2026.pdf"
 paginas: 5
 paginas_sem_texto: 0
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # Port. Conj. MF - CGIBS nº 14-2026

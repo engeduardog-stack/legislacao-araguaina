@@ -1,5 +1,157 @@
 [
  {
+  "idAto": 154773,
+  "numeroAto": "59",
+  "anoAto": "2026",
+  "dataAto": "25/11/2026",
+  "dataPublicacao": "26/11/2026",
+  "tipoAto": {
+   "nomeTipoAto": "Portaria",
+   "siglaTipoAto": "Port.",
+   "prioridadeTipoAto": 25,
+   "idTipoAto": 57
+  },
+  "orgaos": [
+   {
+    "siglaOrgao": "CGSN",
+    "nomeOrgao": "Comitê Gestor do Simples Nacional",
+    "prioridadeOrgao": 45,
+    "idOrgao": 51
+   }
+  ],
+  "ementa": "Dispõe sobre prorrogação das datas de vencimento dos tributos apurados no âmbito do Simples Nacional e das parcelas referentes aos parcelamentos relativos ao Simples Nacional administrados pela Secretaria Especial da Receita Federal do Brasil (RFB) e pela Procuradoria-Geral da Fazenda nacional (PGFN) para contribuintes com matriz no município de Tupanciretã – RS.",
+  "conteudo": null,
+  "texto": null,
+  "internet": "1",
+  "vigente": "1",
+  "resumoRevogado": null,
+  "revigorado": "0",
+  "resumoRevigorado": null,
+  "score": "0.00",
+  "prioridadeOrgao": "45",
+  "prioridadeTipoAto": "25",
+  "tipoSolucao": null,
+  "comportamento": null,
+  "explanation": null,
+  "urlVisualizacao": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154773",
+  "corTextoConsulta": "",
+  "textoConsulta": null
+ },
+ {
+  "idAto": 154765,
+  "numeroAto": "198",
+  "anoAto": "2026",
+  "dataAto": "16/11/2026",
+  "dataPublicacao": "25/11/2026",
+  "tipoAto": {
+   "nomeTipoAto": "Resolução",
+   "siglaTipoAto": "Resol.",
+   "prioridadeTipoAto": 23,
+   "idTipoAto": 67
+  },
+  "orgaos": [
+   {
+    "siglaOrgao": "CGSN",
+    "nomeOrgao": "Comitê Gestor do Simples Nacional",
+    "prioridadeOrgao": 45,
+    "idOrgao": 51
+   }
+  ],
+  "ementa": "Altera a Resolução CGSN nº 140, de 22 de maio de 2018, que dispõe sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.",
+  "conteudo": null,
+  "texto": null,
+  "internet": "1",
+  "vigente": "1",
+  "resumoRevogado": null,
+  "revigorado": "0",
+  "resumoRevigorado": null,
+  "score": "0.00",
+  "prioridadeOrgao": "45",
+  "prioridadeTipoAto": "23",
+  "tipoSolucao": null,
+  "comportamento": null,
+  "explanation": null,
+  "urlVisualizacao": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154765",
+  "corTextoConsulta": "",
+  "textoConsulta": null
+ },
+ {
+  "idAto": 154693,
+  "numeroAto": "197",
+  "anoAto": "2026",
+  "dataAto": "16/11/2026",
+  "dataPublicacao": "24/11/2026",
+  "tipoAto": {
+   "nomeTipoAto": "Resolução",
+   "siglaTipoAto": "Resol.",
+   "prioridadeTipoAto": 23,
+   "idTipoAto": 67
+  },
+  "orgaos": [
+   {
+    "siglaOrgao": "CGSN",
+    "nomeOrgao": "Comitê Gestor do Simples Nacional",
+    "prioridadeOrgao": 45,
+    "idOrgao": 51
+   }
+  ],
+  "ementa": "Altera o Regimento Interno do Comitê Gestor do Simples Nacional, aprovado pela Resolução CGSN nº 176, de 19 de junho de 2024.",
+  "conteudo": null,
+  "texto": null,
+  "internet": "1",
+  "vigente": "1",
+  "resumoRevogado": null,
+  "revigorado": "0",
+  "resumoRevigorado": null,
+  "score": "0.00",
+  "prioridadeOrgao": "45",
+  "prioridadeTipoAto": "23",
+  "tipoSolucao": null,
+  "comportamento": null,
+  "explanation": null,
+  "urlVisualizacao": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154693",
+  "corTextoConsulta": "",
+  "textoConsulta": null
+ },
+ {
+  "idAto": 154694,
+  "numeroAto": "196",
+  "anoAto": "2026",
+  "dataAto": "16/11/2026",
+  "dataPublicacao": "24/11/2026",
+  "tipoAto": {
+   "nomeTipoAto": "Resolução",
+   "siglaTipoAto": "Resol.",
+   "prioridadeTipoAto": 23,
+   "idTipoAto": 67
+  },
+  "orgaos": [
+   {
+    "siglaOrgao": "CGSN",
+    "nomeOrgao": "Comitê Gestor do Simples Nacional",
+    "prioridadeOrgao": 45,
+    "idOrgao": 51
+   }
+  ],
+  "ementa": "Altera as Resoluções CGSN nº 140, de 22 de maio de 2018, e nº 190, de 4 de agosto de 2026, que dispõem sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte - Simples Nacional.",
+  "conteudo": null,
+  "texto": null,
+  "internet": "1",
+  "vigente": "1",
+  "resumoRevogado": null,
+  "revigorado": "0",
+  "resumoRevigorado": null,
+  "score": "0.00",
+  "prioridadeOrgao": "45",
+  "prioridadeTipoAto": "23",
+  "tipoSolucao": null,
+  "comportamento": null,
+  "explanation": null,
+  "urlVisualizacao": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154694",
+  "corTextoConsulta": "",
+  "textoConsulta": null
+ },
+ {
   "idAto": 154194,
   "numeroAto": "195",
   "anoAto": "2026",
@@ -262,7 +414,7 @@
   "comportamento": null,
   "explanation": null,
   "urlVisualizacao": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152832",
-  "corTextoConsulta": null,
+  "corTextoConsulta": "",
   "textoConsulta": null
  },
  {
@@ -1212,7 +1364,7 @@
   "comportamento": null,
   "explanation": null,
   "urlVisualizacao": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138852",
-  "corTextoConsulta": null,
+  "corTextoConsulta": "",
   "textoConsulta": null
  },
  {

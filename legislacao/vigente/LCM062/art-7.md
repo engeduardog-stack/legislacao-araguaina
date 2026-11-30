@@ -4,7 +4,7 @@ sigla: LCM062
 artigo: "7"
 paginas_pdf: "2-3"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 7º Fica facultado ao Executivo Municipal o recebimento de imóvel em dação de

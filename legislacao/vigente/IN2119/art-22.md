@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "22"
 paginas_pdf: "4-4"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 22. A entidade está obrigada a atualizar, de forma imediata, qualquer alteração referente aos seus dados cadastrais no CNPJ, observadas as

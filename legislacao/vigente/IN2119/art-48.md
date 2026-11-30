@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "48"
 paginas_pdf: "8-9"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 48. Sem prejuízo das sanções previstas na legislação, a entidade cuja inscrição no CNPJ tenha sido declarada suspensa fica impedida de:

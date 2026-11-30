@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "4"
 paginas_pdf: "2-2"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 4º Os §§ 1º e 2º do art. 3º da Lei nº 9.249, de 26 de dezembro de 1995, passam a vigorar com a seguinte

@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "47"
 paginas_pdf: "16-16"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 47. A pessoa física ou jurídica submetida a ação fiscal por parte da Secretaria da Receita Federal poderá pagar,

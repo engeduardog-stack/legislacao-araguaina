@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Lei Municipal 2494-2006 - Parcelamento do Solo Urbano (portal, anteprojeto).pdf"
 paginas: 14
 artigos: 56
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # Lei 2.494/2006 (parcelamento do solo urbano; texto do portal, anteprojeto) (PARC2494)

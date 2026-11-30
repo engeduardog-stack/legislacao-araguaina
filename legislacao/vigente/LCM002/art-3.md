@@ -4,7 +4,7 @@ sigla: LCM002
 artigo: "3"
 paginas_pdf: "2-3"
 situacao: vigente, altera a Lei 2.495 (art. 10, I, II, VI, VII e VIII). Art. 10, I e II foram novamente alterados pelas LCM 188/2024 e 211/2025; a LCM 211/2025 também altera esta lei
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 3º. O inciso VI do Artigo 21, da Lei nº. 2495 de 28 de dezembro de 2006,

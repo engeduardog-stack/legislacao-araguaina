@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "80-C"
 paginas_pdf: "27-27"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 80-C.  (Revogado pela Lei nº 14.195, de 2021)

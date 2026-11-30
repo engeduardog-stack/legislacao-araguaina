@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "64"
 paginas_pdf: "20-21"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 64. Os pagamentos efetuados por órgãos, autarquias e fundações da administração pública federal a pessoas

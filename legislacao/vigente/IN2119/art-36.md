@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "36"
 paginas_pdf: "6-6"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 36. Poderão ser anexados ao processo outros documentos que contribuam para a análise do caso, tais como:

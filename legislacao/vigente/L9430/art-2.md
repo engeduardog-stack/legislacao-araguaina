@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "2"
 paginas_pdf: "1-2"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 2o  A pessoa jurídica sujeita a tributação com base no lucro real poderá optar pela pagamento do imposto, em cada

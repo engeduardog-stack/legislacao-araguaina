@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Lei Complementar Municipal 062-2018 - outorga onerosa (art. 52 do Plano Diretor).pdf"
 paginas: 4
 artigos: 11
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # LCM 062/2018 (outorga onerosa, art. 52 do Plano Diretor) (LCM062)

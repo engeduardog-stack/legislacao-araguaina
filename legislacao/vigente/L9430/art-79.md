@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "79"
 paginas_pdf: "26-27"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 79. Os bens admitidos temporariamente no País, para utilização econômica, ficam sujeitos ao pagamento dos

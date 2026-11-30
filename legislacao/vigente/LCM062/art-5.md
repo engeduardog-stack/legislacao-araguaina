@@ -4,7 +4,7 @@ sigla: LCM062
 artigo: "5"
 paginas_pdf: "2-2"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 5º No caso de utilização do instrumento da Outorga Onerosa do Direito de

@@ -31,6 +31,8 @@ https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/92278
 [Alterado(a) pelo(a) Resolução CGSN nº 191, de 4 de agosto de 2026]
 [Alterado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026]
 [Alterado(a) pelo(a) Resolução CGSN nº 195, de 21 de outubro de 2026]
+[Alterado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026]
+[Alterado(a) pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026]
 Dispõe sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional).
 O Comitê Gestor do Simples Nacional, no exercício das competências que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006, o Decreto nº 6.038, de 7 de fevereiro de 2007, e o Regimento Interno aprovado pela Resolução CGSN nº 1, de 19 de março de 2007, resolve:
 O COMITÊ GESTOR DO SIMPLES NACIONAL, no uso das atribuições que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006, o Decreto nº 6.038, de 7 de fevereiro de 2007, e o Regimento Interno, aprovado pela Resolução CGSN nº 163, de 21 de janeiro de 2022, resolve: [Redação dada pelo(a) Resolução CGSN nº 171, de 26 de outubro de 2022] (vigência desde 27/10/2022)
@@ -55,8 +57,9 @@ IV - empresa em início de atividade aquela que se encontra no período de 180 (
 IV - empresa em início de atividade aquela que se encontra no período de 60 (sessenta) dias a partir da data de abertura constante do Cadastro Nacional da Pessoa Jurídica (CNPJ); e (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º) [Redação dada pelo(a) Resolução CGSN nº 150, de 3 de dezembro de 2019] (vigência desde 01/01/2020) [Vide o(a) Resolução CGSN nº 150, de 3 de dezembro de 2019] (vigência desde 01/01/2020)
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 V - data de início de atividade a data de abertura constante do CNPJ. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 1º Para fins de opção e permanência no Simples Nacional, a ME ou a EPP poderá auferir em cada ano-calendário receitas no mercado interno até o limite de R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) e, adicionalmente, receitas decorrentes da exportação de mercadorias ou serviços para o exterior, inclusive quando realizada por meio de empresa comercial exportadora ou de sociedade de propósito específico prevista no art. 56 da Lei Complementar nº 123, de 2006, desde que as receitas de exportação também não excedam R$ 4.800.000,00 (quatro milhões e oitocentos mil reais). (Lei Complementar nº 123, de 2006, art. 3º, §§ 10 e 14)
 § 1º Para fins de opção e permanência no Simples Nacional, poderão ser auferidas, em cada ano-calendário, receitas no mercado interno até o limite de R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) e, adicionalmente, receitas decorrentes da exportação de mercadorias ou serviços para o exterior, inclusive quando realizada por meio de empresa comercial exportadora ou de sociedade de propósito específico prevista no art. 56 da Lei Complementar nº 123, de 2006, desde que as receitas de exportação também não excedam R$ 4.800.000,00 (quatro milhões e oitocentos mil reais). (Lei Complementar nº 123, de 2006, art. 3º, §§ 10 e 14) [Redação dada pelo(a) Resolução CGSN nº 156, de 29 de setembro de 2020] (vigência desde 05/10/2020)
 § 2º A empresa que, no ano-calendário, exceder o limite de receita bruta anual ou o limite adicional para exportação previstos no § 1º fica excluída do Simples Nacional, ressalvado o disposto no § 3º. (Lei Complementar nº 123, de 2006, art. 3º, §§ 9º e 14)
@@ -66,16 +69,18 @@ I - mês subsequente àquele em que o excesso da receita bruta acumulada no ano 
 II - ano-calendário subsequente àquele em que o excesso da receita bruta acumulada no ano não for superior a 20% (vinte por cento) de cada um dos limites previstos no § 1º.
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 § 4º Também compõem a receita bruta de que trata este artigo: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, e art. 3º, § 1º)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 I - o custo do financiamento nas vendas a prazo, contido no valor dos bens ou serviços ou destacado no documento fiscal;
 II - as gorjetas, sejam elas compulsórias ou não;
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 III - os royalties, aluguéis e demais receitas decorrentes de cessão de direito de uso ou gozo; e
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 IV - as verbas de patrocínio.
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 5º Não compõem a receita bruta de que trata este artigo: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, e art. 3º, § 1º)
 I - a venda de bens do ativo imobilizado;
-II - os juros moratórios, as multas e quaisquer outros encargos auferidos em decorrência do atraso no pagamento de operações ou prestações;
+II - os juros moratórios, as multas e quaisquer outros encargos auferidos em decorrência do atraso no pagamento de operações ou prestações; [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 III - a remessa de mercadorias a título de bonificação, doação ou brinde, desde que seja incondicional e não haja contraprestação por parte do destinatário;
 IV - a remessa de amostra grátis;
 V - os valores recebidos a título de multa ou indenização por rescisão contratual, desde que não corresponda à parte executada do contrato;
@@ -89,12 +94,15 @@ I - que sejam disponibilizados para uso na produção ou fornecimento de bens ou
 II – cuja desincorporação ocorra a partir do décimo terceiro mês contado da respectiva entrada.
 § 7º O adimplemento das obrigações comerciais por meio de troca de mercadorias, prestação de serviços, compensação de créditos ou qualquer outra forma de contraprestação é considerado receita bruta para as partes envolvidas. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, e art. 3º, § 1º, Lei nº 10.406, de 10 de janeiro de 2002, art. 533, caput)
 § 8º As receitas decorrentes da venda de bens ou direitos ou da prestação de serviços devem ser reconhecidas quando do faturamento, da entrega do bem ou do direito ou à proporção em que os serviços forem efetivamente prestados, o que primeiro ocorrer. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º e art. 18, § 3º)
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 9º Aplica-se o disposto no § 8º também na hipótese de valores recebidos adiantadamente, ainda que no regime de caixa, e às vendas para entrega futura. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º, e art. 18, § 3º)
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 10. Para fins do disposto nesta Resolução, em relação às entidades de que trata o inciso I do caput e o art. 100, ainda que em inscrições cadastrais distintas ou na qualidade de contribuinte individual, devem ser considerados: (Lei Complementar nº 123, de 2006, art. 3º, § 19) [Incluído(a) pelo(a) Resolução CGSN nº 183, de 26 de setembro de 2025] (vigência desde 13/10/2025)
 I - todas as atividades econômicas exercidas e as receitas brutas auferidas em um mesmo ano-calendário; e [Incluído(a) pelo(a) Resolução CGSN nº 183, de 26 de setembro de 2025] (vigência desde 13/10/2025)
 II - todos os débitos tributários exigíveis. [Incluído(a) pelo(a) Resolução CGSN nº 183, de 26 de setembro de 2025] (vigência desde 13/10/2025)
@@ -172,8 +180,8 @@ a) em relação aos serviços sujeitos a substituição tributária ou retençã
 b) na importação de serviços;
 c) em valor fixo pelos escritórios de serviços contábeis, quando previsto pela legislação municipal; e
 d) nas hipóteses de impedimento a que se refere o art. 12;
-XIV - tributos devidos pela pessoa jurídica na condição de substituto ou responsável tributário; e
-XV - demais tributos de competência da União, dos Estados, do Distrito Federal ou dos Municípios, não relacionados neste artigo e no art. 4º.
+XIV - tributos devidos pela pessoa jurídica na condição de substituto ou responsável tributário; e [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+XV - demais tributos de competência da União, dos Estados, do Distrito Federal ou dos Municípios, não relacionados neste artigo e no art. 4º. [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
@@ -196,7 +204,7 @@ Art. 6º A opção pelo Simples Nacional deverá ser formalizada por meio do Por
 § 1º A opção de que trata o caput será formalizada até o último dia útil do mês de janeiro e produzirá efeitos a partir do primeiro dia do ano-calendário da opção, ressalvado o disposto no § 5º. (Lei Complementar nº 123, de 2006, art. 16, § 2º)
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 2º Enquanto não vencido o prazo para formalização da opção o contribuinte poderá: (Lei Complementar nº 123, de 2006, art. 16, caput) [Revogado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 I - regularizar eventuais pendências impeditivas do ingresso no Simples Nacional, e, caso não o faça até o término do prazo a que se refere o § 1º, o ingresso no Regime será indeferido; [Revogado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 II - cancelar o pedido de formalização da opção, salvo se este já houver sido deferido. [Revogado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
@@ -417,8 +425,9 @@ a) RBT12: receita bruta acumulada nos doze meses anteriores ao período de apura
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 b) Aliq: alíquota nominal constante dos Anexos I a V desta Resolução; e
 c) PD: parcela a deduzir constante dos Anexos I a V desta Resolução; e
+c) PD: parcela a deduzir constante dos Anexos I a V desta Resolução; [Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 24/11/2026)
 III - percentual efetivo de cada tributo o calculado mediante multiplicação da alíquota efetiva pelo percentual de repartição constante dos Anexos I a V desta Resolução, observando-se que:
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 a) o percentual efetivo máximo destinado ao ISS será de 5% (cinco por cento), e que eventual diferença será transferida, de forma proporcional, aos tributos federais da mesma faixa de receita bruta anual; e [Revogado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 b) o valor da RBT12, quando for superior ao limite da 5ª faixa de receita bruta anual prevista nos Anexos I a V desta Resolução, nas situações em que o sublimite de que trata o § 1º do art. 9º não for excedido, o percentual efetivo do ICMS e do ISS será calculado mediante aplicação da fórmula {[(RBT12 × alíquota nominal da 5ª faixa) – (menos) a Parcela a Deduzir da 5ª Faixa]/RBT12} × o Percentual de Distribuição do ICMS e do ISS da 5ª faixa. [Revogado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
@@ -593,6 +602,14 @@ III - das mercadorias produzidas pelo prestador dos serviços fora do local da p
 § 18. A receita obtida pelo salão-parceiro e pelo profissional-parceiro de que trata a Lei nº 12.592, de 2012, deverá ser tributada: (Lei Complementar nº 123, de 2006, art. 3º, §§ 1º e 16; art. 18, § 4º)
 I - na forma prevista no Anexo III desta Resolução, quanto aos serviços e produtos neles empregados; e
 II - na forma prevista no Anexo I desta Resolução, quanto aos produtos e mercadorias comercializados.
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 Art. 26. Na hipótese de a ME ou EPP optante pelo Simples Nacional obter receitas decorrentes da prestação de serviços previstas no inciso V do § 1º do art. 25, deverá apurar o fator “r”, que é a razão entre a: (Lei Complementar nº 123, de 2006, art. 18, §§ 5º-J, 5º-K e 5º-M)
 I - folha de salários, incluídos encargos, nos 12 (doze) meses anteriores ao período de apuração; e
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
@@ -621,11 +638,11 @@ V - RBT12r, a receita bruta acumulada dos 12 (doze) meses anteriores ao PA, cons
 § 6º Para o cálculo do fator “r” referente a período de apuração do mês de início de atividades: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 I - se a FSPA for maior do que 0 (zero) e a RPA for igual a 0 (zero), o fator “r” será igual a 0,28 (vinte e oito centésimos);
-I - se a FSPA for maior do que 0 (zero) e a RPAr for igual a 0 (zero), o fator "r" será igual a 0,28 (vinte e oito centésimos); [Redação dada pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019)
+I - se a FSPA for maior do que 0 (zero) e a RPAr for igual a 0 (zero), o fator "r" será igual a 0,28 (vinte e oito centésimos); [Redação dada pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 II - se a FSPA for igual a 0 (zero) e a RPA for maior do que 0 (zero), o fator “r” será igual a 0,01 (um centésimo); e
-II - se a FSPA for igual a 0 (zero) e a RPAr for maior do que 0 (zero), o fator "r" será igual a 0,01 (um centésimo); e [Redação dada pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019)
+II - se a FSPA for igual a 0 (zero) e a RPAr for maior do que 0 (zero), o fator "r" será igual a 0,01 (um centésimo); e [Redação dada pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 III - se a FSPA e a RPA forem maiores do que 0 (zero), o fator “r” corresponderá à divisão entre a FS12 e a RBT12r.
-III - se a FSPA e a RPAr forem maiores do que 0 (zero), o fator "r" corresponderá à divisão entre a FSPA e a RPAr. [Redação dada pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019)
+III - se a FSPA e a RPAr forem maiores do que 0 (zero), o fator "r" corresponderá à divisão entre a FSPA e a RPAr. [Redação dada pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 7º Para o cálculo do fator “r” referente a período de apuração posterior ao mês de início de atividades: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 I - se FS12 e RBT12r forem iguais a 0 (zero), o fator “r” será igual a 0,01 (um centésimo);
@@ -742,19 +759,25 @@ III - serão compartilhadas entre as administrações tributárias da União, do
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 Art. 39. A alteração das informações prestadas no PGDAS-D será efetuada por meio de retificação relativa ao respectivo período de apuração. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 § 1º A retificação terá a mesma natureza da declaração originariamente apresentada, substituindo-a integralmente, e servirá para declarar novos débitos, e aumentar ou reduzir os valores de débitos já informados. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 § 2º A retificação não produzirá efeitos quando tiver por objeto reduzir débitos relativos aos períodos de apuração: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
-I - cujos saldos a pagar tenham sido objeto de pedido de parcelamento deferido ou já tenham sido enviados à Procuradoria-Geral da Fazenda Nacional (PGFN) para inscrição em Dívida Ativa da União (DAU), ou, com relação ao ICMS ou ao ISS, transferidos ao Estado ou Município que tenha efetuado o convênio previsto no art. 139; ou
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+I - cujos saldos a pagar tenham sido objeto de pedido de parcelamento deferido ou já tenham sido enviados à Procuradoria-Geral da Fazenda Nacional (PGFN) para inscrição em Dívida Ativa da União (DAU), ou, com relação ao ICMS ou ao ISS, transferidos ao Estado ou Município que tenha efetuado o convênio previsto no art. 139; ou [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 II - em relação aos quais a ME ou EPP tenha sido intimada sobre o início de procedimento fiscal. [Revogado(a) pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019)
 § 3º Na hipótese prevista no inciso I do § 2º, o ajuste dos valores dos débitos decorrentes da retificação no PGDAS-D, nos sistemas de cobrança pertinentes, poderá ser efetuado: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 I - pelo Estado ou Município, com relação ao ICMS ou ISS, quando firmado o convênio previsto no art. 139 e os débitos já tiverem sido transferidos;
-II - pela RFB, nos demais casos.
+II - pela RFB, nos demais casos. [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 4º O ajuste a que se refere o § 3º dependerá de prova inequívoca da ocorrência de erro de fato no preenchimento da declaração. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º; Lei nº 5.172, de 1966, art. 147, § 1º)
 § 5º O direito de a ME ou EPP retificar as informações prestadas no PGDAS-D extingue-se em 5 (cinco) anos contados a partir do 1º (primeiro) dia do exercício seguinte àquele ao qual se refere a declaração. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 § 6º Não se considera espontânea e não produzirá efeitos a declaração entregue após a data da ciência de início de procedimento fiscal relativo às informações declaradas ou retificadas. (Lei nº 5.172, de 1966, art. 138, parágrafo único) [Incluído(a) pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019)
@@ -803,9 +826,9 @@ III - que contenha cópia do ato do Ministério da Integração e do Desenvolvim
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
@@ -856,6 +879,7 @@ V - identificação da máquina autenticadora.
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 Seção VI
 Do Parcelamento dos Débitos Tributários Apurados no Simples Nacional
 Subseção I
@@ -884,12 +908,16 @@ Subseção III
 Da Concessão e Administração
 Art. 48. A concessão e a administração do parcelamento serão de responsabilidade: (Lei Complementar nº 123, de 2006, art. 21, § 15, art. 41, § 5º, inciso V)
 I - da RFB, exceto nas hipóteses dos incisos II e III;
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 II - da PGFN, relativamente aos débitos inscritos em DAU; ou
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 III - do Estado, Distrito Federal ou Município em relação aos débitos de ICMS ou de ISS:
 a) transferidos para inscrição em dívida ativa, em face do convênio previsto no art. 139; (Lei Complementar nº 123, de 2006, art. 21, §§ 15 e 19)
 b) lançados pelo ente federado nos termos do art. 142; (Lei Complementar nº 123, de 2006, art. 21, § 19)
 b) lançados pelo ente federado nos termos do art. 90-A; ou (Lei Complementar nº 123, de 2006, art. 21, § 19) [Redação dada pelo(a) Resolução CGSN nº 171, de 26 de outubro de 2022] (vigência desde 27/10/2022)
 c) transferidos para inscrição em dívida ativa, independentemente do convênio previsto no art. 139, com relação aos débitos devidos pelo MEI e apurados no Simei. (Lei Complementar nº 123, de 2006, art. 21, § 15; art. 41, § 5º, inciso V)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 1º Até o dia 15 de cada mês, a PGFN informará à Secretaria-Executiva do CGSN, para publicação no Portal do Simples Nacional, a relação de entes federados que firmaram até o mês anterior o convênio a que se refere a alínea “a” do inciso III do caput. (Lei Complementar nº 123, de 2006, art. 21, § 15)
 § 2º O parcelamento dos débitos a que se refere a alínea “b” do inciso III do caput deste artigo será concedido e administrado de acordo com a legislação do ente federado responsável pelo lançamento. (Lei Complementar nº 123, de 2006, art. 21, § 19)
 § 3º No âmbito do Estado, Distrito Federal ou Município, o(s) órgão(s) concessor(es) serão indicados com base na legislação do respectivo ente federado. (Lei Complementar nº 123, de 2006, art. 21, § 15)
@@ -950,16 +978,20 @@ Art. 58. A ME ou EPP optante pelo Simples Nacional não fará jus à apropriaç�
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 § 2º Mediante deliberação exclusiva e unilateral dos Estados e do Distrito Federal, poderá ser concedido às pessoas jurídicas e àquelas a elas equiparadas pela legislação tributária, não optantes pelo Simples Nacional, crédito correspondente ao ICMS incidente sobre os insumos utilizados nas mercadorias adquiridas de indústria optante pelo Simples Nacional, sendo vedado o estabelecimento de diferenciação no valor do crédito em razão da procedência dessas mercadorias. (Lei Complementar nº 123, de 2006, art. 23, § 5º)
 § 3º As pessoas jurídicas sujeitas ao regime de apuração não cumulativa da Contribuição para o PIS/Pasep e da Cofins, observadas as vedações previstas e demais disposições da legislação aplicável, podem descontar créditos calculados em relação às aquisições de bens e serviços de pessoa jurídica optante pelo Simples Nacional. (Lei Complementar nº 123, de 2006, art. 23, § 6º; Lei nº 10.637, de 30 de dezembro de 2002, art. 3º; Lei nº 10.833, de 29 de dezembro de 2003, art. 3º) [Revogado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 Seção VIII
 Das Obrigações Acessórias
 Subseção I
 Dos Documentos e Livros Fiscais e Contábeis
 Art. 59. A ME ou EPP optante pelo Simples Nacional utilizará, conforme as operações e prestações que realizar, os documentos fiscais: (Lei Complementar nº 123, de 2006, art. 18-A, § 20; art. 26, inciso I e § 8º)
 I - autorizados pelos entes federados onde a empresa tiver estabelecimento, inclusive os emitidos por meio eletrônico;
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 II - emitidos diretamente por sistema nacional informatizado, com autorização eletrônica, sem custos para a ME ou EPP, quando houver sua disponibilização no Portal do Simples Nacional.
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 1º Relativamente à prestação de serviços sujeita ao ISS, a ME ou EPP optante pelo Simples Nacional utilizará a Nota Fiscal de Serviços, conforme modelo aprovado e autorizado pelo Município, ou Distrito Federal, ou outro documento fiscal autorizado conjuntamente pelo Estado e pelo Município da sua circunscrição fiscal. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
 § 1º Relativamente à prestação de serviços sujeita à Nota Fiscal de Serviços, a Microempresa (ME) ou Empresa de Pequeno Porte (EPP) optante pelo Simples Nacional utilizará, obrigatoriamente, a Nota Fiscal de Serviço eletrônica (NFS-e) de padrão nacional, emitida pelo Emissor Nacional da NFS-e, por meio das seguintes versões: [Redação dada pelo(a) Resolução CGSN nº 191, de 4 de agosto de 2026] (vigência desde 01/11/2026)
 I - emissor de NFS-e web; e [Incluído(a) pelo(a) Resolução CGSN nº 191, de 4 de agosto de 2026] (vigência desde 01/11/2026)
@@ -976,28 +1008,39 @@ II - disponibilização dos documentos fiscais aos Entes da Federação em ambie
 § 2º O salão-parceiro de que trata a Lei nº 12.592, de 2012 deverá emitir documento fiscal para o consumidor com a indicação do total das receitas de serviços e produtos neles empregados e a discriminação das cotas-parte do salão-parceiro e do profissional-parceiro, bem como o CNPJ deste. (Lei Complementar nº 123, de 2006, art. 26, inciso I)
 § 3º O profissional-parceiro emitirá documento fiscal destinado ao salão-parceiro relativamente ao valor das cotas-parte recebidas. (Lei Complementar nº 123, de 2006, art. 26, inciso I)
 § 4º A utilização dos documentos fiscais fica condicionada: (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 I - à inutilização dos campos destinados à base de cálculo e ao imposto destacado, de obrigação própria, sem prejuízo do disposto no art. 58; e
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 II - à indicação, no campo destinado às informações complementares ou, em sua falta, no corpo do documento, por qualquer meio gráfico indelével, das expressões:
-a) “DOCUMENTO EMITIDO POR ME OU EPP OPTANTE PELO SIMPLES NACIONAL”; e
-b) “NÃO GERA DIREITO A CRÉDITO FISCAL DE IPI”.
-§ 5º Na hipótese de o estabelecimento da ME ou EPP estar impedido de recolher o ICMS e o ISS pelo Simples Nacional, em decorrência de haver excedido o sublimite vigente, em face do disposto no art. 12: (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+a) “DOCUMENTO EMITIDO POR ME OU EPP OPTANTE PELO SIMPLES NACIONAL”; e [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+b) “NÃO GERA DIREITO A CRÉDITO FISCAL DE IPI”. [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+§ 5º Na hipótese de o estabelecimento da ME ou EPP estar impedido de recolher o ICMS e o ISS pelo Simples Nacional, em decorrência de haver excedido o sublimite vigente, em face do disposto no art. 12: (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 I - não se aplica a inutilização dos campos prevista no inciso I do § 2º; e
-I - não se aplica a inutilização dos campos prevista no inciso I do § 4º; e [Redação dada pelo(a) Resolução CGSN nº 142, de 21 de agosto de 2018] (vigência desde 24/08/2018)
-II - o contribuinte deverá consignar, no campo destinado às informações complementares ou, em sua falta, no corpo do documento, por qualquer meio gráfico indelével, as expressões:
-a) “ESTABELECIMENTO IMPEDIDO DE RECOLHER O ICMS/ISS PELO SIMPLES NACIONAL, NOS TERMOS DO § 1º DO ART. 20 DA LEI COMPLEMENTAR Nº 123, DE 2006”;
-b) “NÃO GERA DIREITO A CRÉDITO FISCAL DE IPI”.
+I - não se aplica a inutilização dos campos prevista no inciso I do § 4º; e [Redação dada pelo(a) Resolução CGSN nº 142, de 21 de agosto de 2018] (vigência desde 24/08/2018) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+II - o contribuinte deverá consignar, no campo destinado às informações complementares ou, em sua falta, no corpo do documento, por qualquer meio gráfico indelével, as expressões: [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+a) “ESTABELECIMENTO IMPEDIDO DE RECOLHER O ICMS/ISS PELO SIMPLES NACIONAL, NOS TERMOS DO § 1º DO ART. 20 DA LEI COMPLEMENTAR Nº 123, DE 2006”; [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+b) “NÃO GERA DIREITO A CRÉDITO FISCAL DE IPI”. [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 6º Quando a ME ou EPP revestir-se da condição de responsável, inclusive de substituto tributário, fará a indicação alusiva à base de cálculo e ao imposto retido no campo próprio ou, em sua falta, no corpo do documento fiscal utilizado na operação ou prestação. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 7º Na hipótese de devolução de mercadoria a contribuinte não optante pelo Simples Nacional, a ME ou EPP fará a indicação no campo “Informações Complementares”, ou no corpo da Nota Fiscal Modelo 1, 1-A, ou Avulsa, da base de cálculo, do imposto destacado, e do número da nota fiscal de compra da mercadoria devolvida, observado o disposto no art. 67. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 8º Ressalvado o disposto no § 4º, na hipótese de emissão de documento fiscal de entrada relativo à operação ou prestação prevista no inciso XII do art. 5º, a ME ou a EPP fará a indicação da base de cálculo e do ICMS porventura devido no campo “Informações Complementares” ou, em sua falta, no corpo do documento, observado o disposto no art. 67. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 9º Na hipótese de emissão de Nota Fiscal Eletrônica (NF-e), modelo 55, não se aplicará o disposto nos §§ 5º e 6º, e a base de cálculo e o ICMS porventura devido devem ser indicados nos campos próprios, conforme estabelecido em manual de especificações e critérios técnicos da NF-e, baixado nos termos do Ajuste SINIEF que instituiu o referido documento eletrônico. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
-§ 9º Na hipótese de emissão de Nota Fiscal Eletrônica (NF-e), modelo 55, não se aplicará o disposto nos §§ 5º a 8º, e a base de cálculo e o ICMS porventura devido devem ser indicados nos campos próprios, conforme estabelecido em manual de especificações e critérios técnicos da NF-e, baixado nos termos do Ajuste SINIEF que instituiu o referido documento eletrônico. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º) [Redação dada pelo(a) Resolução CGSN nº 142, de 21 de agosto de 2018] (vigência desde 24/08/2018)
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+§ 9º Na hipótese de emissão de Nota Fiscal Eletrônica (NF-e), modelo 55, não se aplicará o disposto nos §§ 5º a 8º, e a base de cálculo e o ICMS porventura devido devem ser indicados nos campos próprios, conforme estabelecido em manual de especificações e critérios técnicos da NF-e, baixado nos termos do Ajuste SINIEF que instituiu o referido documento eletrônico. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º) [Redação dada pelo(a) Resolução CGSN nº 142, de 21 de agosto de 2018] (vigência desde 24/08/2018) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 10. Na prestação de serviço sujeito ao ISS, cujo imposto for de responsabilidade do tomador, o emitente fará a indicação alusiva à base de cálculo e ao imposto devido no campo próprio ou, em sua falta, no corpo do documento fiscal utilizado na prestação, observado o art. 27, no que couber. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
-§ 11. Relativamente ao equipamento Emissor de Cupom Fiscal (ECF), deverão ser observadas as normas estabelecidas nas legislações dos entes federados. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
-§ 12. Os documentos fiscais autorizados anteriormente à opção poderão ser utilizados até o limite do prazo previsto para o seu uso, desde que observadas as condições previstas nesta Resolução. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º)
+§ 11. Relativamente ao equipamento Emissor de Cupom Fiscal (ECF), deverão ser observadas as normas estabelecidas nas legislações dos entes federados. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+§ 12. Os documentos fiscais autorizados anteriormente à opção poderão ser utilizados até o limite do prazo previsto para o seu uso, desde que observadas as condições previstas nesta Resolução. (Lei Complementar nº 123, de 2006, art. 26, inciso I e § 4º) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 Art. 60. A ME ou a EPP optante pelo Simples Nacional que emitir nota fiscal com direito ao crédito estabelecido no § 1º do art. 58, consignará no campo destinado às informações complementares ou, em sua falta, no corpo da nota fiscal, a expressão: "PERMITE O APROVEITAMENTO DO CRÉDITO DE ICMS NO VALOR DE R$...; CORRESPONDENTE À ALÍQUOTA DE...%, NOS TERMOS DO ART. 23 DA LEI COMPLEMENTAR Nº 123, DE 2006". (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º e 6º; art. 26, inciso I e § 4º)
-§ 1º A alíquota aplicável ao cálculo do crédito a que se refere o caput, corresponderá ao percentual efetivo calculado com base na faixa de receita bruta no mercado interno a que a ME ou a EPP estiver sujeita no mês anterior ao da operação, mediante aplicação das alíquotas nominais constantes dos Anexos I ou II desta Resolução, da seguinte forma: {[(RBT12 × alíquota nominal) - (menos) Parcela a Deduzir]/RBT12} × Percentual de Distribuição do ICMS. (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º, 3º e 6º; art. 26, inciso I e § 4º)
-§ 2º Será considerada a média aritmética da receita bruta total dos meses que antecederem o mês anterior ao da operação, multiplicada por 12 (doze), na hipótese de a empresa ter iniciado suas atividades há menos de 13 (treze) meses da operação. (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º, 3º e 6º; art. 26, inciso I e § 4º)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+§ 1º A alíquota aplicável ao cálculo do crédito a que se refere o caput, corresponderá ao percentual efetivo calculado com base na faixa de receita bruta no mercado interno a que a ME ou a EPP estiver sujeita no mês anterior ao da operação, mediante aplicação das alíquotas nominais constantes dos Anexos I ou II desta Resolução, da seguinte forma: {[(RBT12 × alíquota nominal) - (menos) Parcela a Deduzir]/RBT12} × Percentual de Distribuição do ICMS. (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º, 3º e 6º; art. 26, inciso I e § 4º) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+§ 2º Será considerada a média aritmética da receita bruta total dos meses que antecederem o mês anterior ao da operação, multiplicada por 12 (doze), na hipótese de a empresa ter iniciado suas atividades há menos de 13 (treze) meses da operação. (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º, 3º e 6º; art. 26, inciso I e § 4º) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 3º O percentual de crédito de ICMS corresponderá a 1,36% (um inteiro e trinta e seis centésimos por cento) para revenda de mercadorias e 1,44% (um inteiro e quarenta e quatro centésimos por cento) para venda de produtos industrializados pelo contribuinte, na hipótese de a operação ocorrer nos 2 (dois) primeiros meses de início de atividade da ME ou da EPP optante pelo Simples Nacional. (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º, 3º e 6º; art. 26, inciso I e § 4º)
 § 4º No caso de redução de ICMS concedida pelo Estado ou Distrito Federal nos termos do art. 35, esta será considerada no cálculo do percentual de crédito de que tratam os §§ 1º e 3º, conforme critério de concessão disposto na legislação do ente. (Lei Complementar nº 123, de 2006, art. 23, §§ 1º, 2º, 3º e 6º; art. 26, inciso I e § 4º)
 § 5º Na hipótese de emissão de NF-e, o valor correspondente ao crédito e a alíquota referida no caput deste artigo deverão ser informados nos campos próprios do documento fiscal, conforme estabelecido em manual de especificações e critérios técnicos da NF-e, nos termos do Ajuste SINIEF que instituiu o referido documento eletrônico. (Lei Complementar nº 123, de 2006, art. 23, § 6º; art. 26, inciso I e § 4º)
@@ -1070,9 +1113,11 @@ Art. 67. Os livros e documentos fiscais previstos nesta Resolução serão emiti
 Parágrafo único. O disposto no caput não se aplica aos livros e documentos fiscais relativos ao ISS. (Lei Complementar nº 123, de 2006, art. 26, inciso I)
 Art. 68. Será considerado inidôneo o documento fiscal utilizado pela ME ou EPP optante pelo Simples Nacional em desacordo com o disposto nesta Resolução. (Lei Complementar nº 123, de 2006, art. 26, inciso I)
 Art. 68. Será considerado inidôneo o documento fiscal utilizado pela ME ou EPP optante pelo Simples Nacional em desacordo com o disposto nesta Resolução ou na legislação de cada ente federado. (Lei Complementar nº 123, de 2006, art. 26, inciso I) [Redação dada pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 Art. 69. O ato de emissão ou de recepção de documento fiscal por meio eletrônico estabelecido pelas administrações tributárias, em qualquer modalidade, de entrada, de saída ou de prestação, representa sua própria escrituração fiscal e elemento suficiente para a fundamentação e a constituição do crédito tributário, ressalvado o disposto no inciso II do § 1º do art. 64. (Lei Complementar nº 123, de 2006, art. 26, §§ 10 e 15)
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 Parágrafo único. Considera-se recepção de documento fiscal o ato de validação ou confirmação eletrônica praticado pelo contribuinte na forma estipulada pela respectiva legislação tributária. (Lei Complementar nº 123, de 2006, art. 26, §§ 10 e 15)
@@ -1080,6 +1125,7 @@ Art. 70. Os dados dos documentos fiscais de qualquer espécie podem ser comparti
 Art. 70. Os dados dos documentos fiscais de qualquer espécie serão compartilhados entre as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios e, quando emitidos por meio eletrônico, a ME ou a EPP optante pelo Simples Nacional fica desobrigada de transmitir seus dados às referidas administrações tributárias, ressalvado o disposto no art. 64, § 1º, inciso II. (Lei Complementar nº 123, de 2006, art. 25-A; e art. 26, §§ 11 e 15) [Redação dada pelo(a) Resolução CGSN nº 183, de 26 de setembro de 2025] (vigência desde 13/10/2025)
 Art. 71. A ME ou a EPP optante pelo Simples Nacional poderá, opcionalmente, adotar contabilidade simplificada para os registros e controles das operações realizadas, observadas as disposições previstas no Código Civil e nas Normas Brasileiras de Contabilidade editadas pelo Conselho Federal de Contabilidade. (Lei Complementar nº 123, de 2006, art. 27)
 Parágrafo único. Aplica-se a dispensa prevista no § 2º do art. 1.179 do Código Civil ao empresário individual com receita bruta anual de até R$ 81.000,00 (oitenta e um mil reais). (Lei Complementar nº 123, de 2006, art. 68)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 Subseção II
 Das Declarações
 Art. 72. A ME ou a EPP optante pelo Simples Nacional apresentará a Declaração de Informações Socioeconômicas e Fiscais (Defis). (Lei Complementar nº 123, de 2006, art. 25, caput) [Revogado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
@@ -1433,6 +1479,7 @@ CAPÍTULO I
 DA DEFINIÇÃO
 Art. 100. Considera-se MEI o empresário a que se refere o art. 966 do Código Civil ou o empreendedor que exerça as atividades de industrialização, comercialização e prestação de serviços no âmbito rural, optante pelo Simples Nacional, que tenha auferido receita bruta acumulada nos anos-calendário anteriores e em curso de até R$ 81.000,00 (oitenta e um mil reais) e que: (Lei Complementar nº 123, de 2006, art. 18-A, § 1º e § 7º, inciso III)
 Art. 100. Considera-se MEI, observado o disposto no § 1º-C, o empresário individual a que se refere o art. 966 do Código Civil ou o empreendedor, optante pelo Simples Nacional, que tenha auferido receita bruta anual acumulada nos anos-calendário anteriores e em curso de até R$ 81.000,00 (oitenta e um mil reais) e que exerça, de forma independente e exclusiva, apenas as ocupações constantes do Anexo XI, dentre as quais constarão: (Lei Complementar nº 123, de 2006, art. 18-A, § 1º e § 7º, inciso III) [Redação dada pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 I - exerça, de forma independente, apenas as ocupações constantes do Anexo XI desta Resolução; (Lei Complementar nº 123, de 2006, art. 18-A, §§ 4º-B e 17)
 I - exerça, de forma independente, apenas as ocupações constantes do Anexo XI desta Resolução; (Lei Complementar nº 123, de 2006, art. 18-A, §§ 4º-B e 14) [Redação dada pelo(a) Resolução CGSN nº 145, de 11 de junho de 2019] (vigência desde 14/06/2019) [Revogado(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 II - possua um único estabelecimento; (Lei Complementar nº 123, de 2006, art. 18-A, § 4º, inciso II) [Revogado(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
@@ -1441,6 +1488,7 @@ IV - não contrate mais de um empregado, observado o disposto no art. 105. (Lei 
 V - a comercialização e o processamento de produtos de natureza extrativista; (Lei Complementar nº 123, de 2006, art. 18-A, § 1º, I e § 4º-A) e [Incluído(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 VI - a industrialização, a comercialização e a prestação de serviços no âmbito rural. (Lei Complementar nº 123, de 2006, art. 18-A, § 1º, III) [Incluído(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 § 1º No caso de início de atividade, o limite de que trata o caput será de R$ 6.750,00 (seis mil setecentos e cinquenta reais) multiplicados pelo número de meses compreendidos entre o mês de início de atividade e o final do respectivo ano-calendário, considerada a fração de mês como mês completo. (Lei Complementar nº 123, de 2006, art. 18-A, § 2º)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 1º-A. Para fins do disposto no caput, aplicam-se os seguintes limites para o transportador autônomo de cargas inscrito como MEI, que tenha como ocupação profissional exclusiva o transporte rodoviário de cargas nos termos da tabela B do Anexo XI: (Lei Complementar nº 123, de 2006, art. 18-F, incisos I e II) [Incluído(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 I - o limite da receita bruta será de R$ 251.600,00 (duzentos e cinquenta e um mil e seiscentos reais); e [Incluído(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 II - no caso de início de atividade, o limite da receita bruta será de R$ 20.966,67 (vinte mil, novecentos e sessenta e seis reais e sessenta e sete centavos) multiplicados pelo número de meses compreendidos entre o mês de início da atividade e o final do respectivo ano-calendário, considerada a fração de mês como mês completo. [Incluído(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
@@ -1452,6 +1500,7 @@ III - participar de outra empresa como titular, sócio ou administrador; [Inclu�
 IV - constituir-se sob a forma de startup; [Incluído(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 IV - constituir-se sob a forma de startup, ainda que sob o rito previsto no art. 65-A da Lei Complementar nº 123, de 2006; [Redação dada pelo(a) Resolução CGSN nº 171, de 26 de outubro de 2022] (vigência desde 27/10/2022)
 V - contratar mais de um empregado, observado o disposto no art. 105; ou [Incluído(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 VI - realizar cessão ou locação de mão de obra. [Incluído(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 § 2º Observadas as demais condições deste artigo, e para efeito do disposto no inciso I do caput, poderá enquadrar-se como MEI o empresário individual que exerça atividade de comercialização e processamento de produtos de natureza extrativista. (Lei Complementar nº 123, de 2006, art. 18-A, § 4º-A) [Revogado(a) pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 § 3º Para fins do disposto neste Título, o tratamento diferenciado e favorecido previsto para o MEI aplica-se exclusivamente na vigência do período de enquadramento no sistema de recolhimento de que trata o art. 101, exceto na hipótese prevista no inciso II do parágrafo único do art. 116. (Lei Complementar nº 123, de 2006, art. 18-A, § 14)
@@ -1466,6 +1515,7 @@ Art. 100-A. Sem prejuízo do disposto no art. 15, poderá ser incluída no Anexo
 Art. 100-A. Sem prejuízo do disposto no art. 15, poderá ser incluída no Anexo XI como ocupação permitida ao MEI a atividade que: (Lei Complementar nº 123, de 2006, art. 17, XII, art. 18-A, §§ 1º, 4º, 4º-A e 4º-B e art. 18-C) [Redação dada pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 I - seja passível de exercício sem cessão de mão de obra, nos termos do art. 112; [Incluído(a) pelo(a) Resolução CGSN nº 160, de 17 de agosto de 2021] (vigência desde 01/09/2021)
 II - seja passível de exercício por até duas pessoas, nos termos do art. 105; [Incluído(a) pelo(a) Resolução CGSN nº 160, de 17 de agosto de 2021] (vigência desde 01/09/2021)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 III - seja passível de exercício em um único estabelecimento, nos termos do inciso II do art. 100; [Incluído(a) pelo(a) Resolução CGSN nº 160, de 17 de agosto de 2021] (vigência desde 01/09/2021)
 III - seja passível de exercício em um único estabelecimento, nos termos do inciso II do § 1º-C do art. 100; [Redação dada pelo(a) Resolução CGSN nº 165, de 23 de fevereiro de 2022] (vigência desde 25/02/2022)
 IV - não fragilize as relações de trabalho, conforme estabelece o § 4º-B do art. 18-A da Lei Complementar nº 123, de 2006; [Incluído(a) pelo(a) Resolução CGSN nº 160, de 17 de agosto de 2021] (vigência desde 01/09/2021)
@@ -1525,6 +1575,7 @@ Art. 103. Durante a vigência da opção pelo Simei, não se aplicam ao MEI:
 I - valores fixos estabelecidos por Estado, Município ou pelo Distrito Federal na forma prevista no art. 33; (Lei Complementar nº 123, de 2006, art. 18-A, § 3º, inciso I)
 II - as reduções previstas no art. 35, ou qualquer dedução na base de cálculo; (Lei Complementar nº 123, de 2006, art. 18-A, § 3º, inciso II)
 III - isenções específicas para as ME e as EPP concedidas pelo Estado, Município ou pelo Distrito Federal que abranjam integralmente a faixa de receita bruta acumulada de até R$ 81.000,00 (oitenta e um mil reais); (Lei Complementar nº 123, de 2006, art. 18-A, § 3º, inciso III)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 IV - retenções de ISS sobre os serviços prestados; (Lei Complementar nº 123, de 2006, art. 21, § 4º, inciso IV)
 V - atribuições da qualidade de substituto tributário; e (Lei Complementar nº 123, de 2006, art. 18-A, § 14)
 VI - reduções ou isenções de ICMS para produtos da cesta básica, estabelecidos por Estado ou pelo Distrito Federal, em lei específica destinada às ME ou EPP optantes pelo Simples Nacional, na forma prevista no no art. 36. (Lei Complementar nº 123, de 2006, art. 18-A, § 3º, incisos II e III)
@@ -1542,15 +1593,18 @@ Art. 104. Para o contribuinte optante pelo Simei, o Programa Gerador do DAS para
 Seção IV
 Da Contratação de Empregado
 Art. 105. O MEI poderá contratar um único empregado que receba exclusivamente 1 (um) salário mínimo previsto em lei federal ou estadual ou o piso salarial da categoria profissional, definido em lei federal ou por convenção coletiva da categoria. (Lei Complementar nº 123, de 2006, art. 18-C)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 1º Na hipótese referida no caput, o MEI: (Lei Complementar nº 123, de 2006, art. 18-C, § 1º)
-§ 1º O MEI fica dispensado:
 I - deverá reter e recolher a contribuição previdenciária devida pelo segurado a seu serviço, na forma estabelecida pela lei, observados prazo e condições estabelecidos pela RFB;
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 II - ficará obrigado a prestar informações relativas ao segurado a seu serviço, e deve cumprir o disposto no inciso IV do art. 32 da Lei nº 8.212, de 1991;
-§ 1º O MEI fica dispensado: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º; art. 26, §§ 1º, 2º, 5º e 15) [Redação dada pelo(a) Resolução CGSN nº 169, de 27 de julho de 2022] (vigência desde 01/09/2023) [Vide o(a) Resolução CGSN nº 169, de 27 de julho de 2022] (vigência desde 01/09/2023)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 III - estará sujeito ao recolhimento da CPP para a Seguridade Social, a cargo da pessoa jurídica, de que trata o art. 22 da Lei nº 8.212, de 1991, calculada à alíquota de 3% (três por cento) sobre o salário de contribuição previsto no caput.
 § 2º Nos casos de afastamento legal do único empregado do MEI, será permitida a contratação de outro empregado, inclusive por prazo determinado, até que cessem as condições do afastamento, na forma estabelecida pelo Ministério do Trabalho e Emprego. (Lei Complementar nº 123, de 2006. art. 18-C, § 2º)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 3º Não se incluem no limite de que trata o caput valores recebidos a título de horas extras e adicionais de insalubridade, periculosidade e por trabalho noturno, bem como os relacionados aos demais direitos constitucionais do trabalhador decorrentes da atividade laboral, inerentes à jornada ou condições do trabalho, e que incidem sobre o salário. (Lei Complementar nº 123, de 2006, art. 18-C)
 § 4º A percepção, pelo empregado, de valores a título de gratificações, gorjetas, percentagens, abonos e demais remunerações de caráter variável é considerada hipótese de descumprimento do limite de que trata o caput. (Lei Complementar nº 123, de 2006, art. 18-C)
+[Redação dada pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 Art. 105-A. O MEI deverá cumprir as obrigações de que trata o § 1º do art. 105, bem como as relativas ao FGTS, por meio do eSocial, o qual deverá gerar um Documento de Arrecadação do eSocial (DAE). (Lei Complementar nº 123, de 2006, art. 18-C, §§ 1º e 3º, inciso II) [Incluído(a) pelo(a) Resolução CGSN nº 160, de 17 de agosto de 2021] (vigência desde 01/01/2022)
 § 1º O cumprimento das obrigações estabelecidas no caput, bem como o recolhimento do correspondente DAE, observado o disposto no § 3º do art. 40, deverá ocorrer até o dia 7 (sete) do mês subsequente àquele em que os valores são devidos, com exceção dos casos referidos no § 2º. (Lei Complementar nº 123, de 2006, art. 18-C, §§ 1º e 3º, inciso II) [Incluído(a) pelo(a) Resolução CGSN nº 161, de 28 de outubro de 2021] (vigência desde 29/10/2021)
 § 1º O cumprimento das obrigações estabelecidas no caput, bem como o recolhimento do correspondente DAE, observado o disposto no § 3º do art. 40, deverá ocorrer até o dia 20 (vinte) do mês subsequente àquele em que os valores são devidos, com exceção dos casos referidos no § 2º. (Lei Complementar nº 123, de 2006, art. 18-C, §§ 1º e 3º, inciso II) [Redação dada pelo(a) Resolução CGSN nº 160, de 17 de agosto de 2021] (vigência desde 01/01/2022)
@@ -1577,6 +1631,7 @@ b) ficará obrigado à sua emissão: [Revogado(a) pelo(a) Resolução CGSN nº 1
 1. nas prestações de serviços para tomador inscrito no CNPJ; e [Revogado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 2. nas operações com mercadorias para destinatário inscrito no CNPJ, quando o destinatário não emitir nota fiscal de entrada. [Revogado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 § 1º O MEI fica dispensado:
+§ 1º O MEI fica dispensado: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º; art. 26, §§ 1º, 2º, 5º e 15) [Redação dada pelo(a) Resolução CGSN nº 169, de 27 de julho de 2022] (vigência desde 01/09/2023) [Vide o(a) Resolução CGSN nº 169, de 27 de julho de 2022] (vigência desde 01/09/2023)
 I – da escrituração dos livros fiscais e contábeis;
 II - da Declaração Eletrônica de Serviços; e
 II - da Declaração Eletrônica de Serviços; [Redação dada pelo(a) Resolução CGSN nº 169, de 27 de julho de 2022] (vigência desde 01/09/2023) [Vide o(a) Resolução CGSN nº 169, de 27 de julho de 2022] (vigência desde 01/09/2023)
@@ -1613,6 +1668,7 @@ II - serviços de comunicação API disponibilizados aos Municípios para a dist
 § 5º O acesso nos termos definidos no § 4º se dará mediante o atendimento a requisitos mínimos de segurança do ambiente de dados da NFS-e, formalizado por meio de instrumento específico. (Lei Complementar nº 123, de 2006, art. 26, § 11) [Incluído(a) pelo(a) Resolução CGSN nº 169, de 27 de julho de 2022] (vigência desde 01/09/2023) [Vide o(a) Resolução CGSN nº 169, de 27 de julho de 2022] (vigência desde 01/09/2023)
 [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 [Incluído(a) pelo(a) Resolução CGSN nº 195, de 21 de outubro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 Art. 107. A simplificação da exigência referente ao cadastro fiscal estadual ou municipal do MEI não dispensa a emissão de documentos fiscais de compra, venda ou prestação de serviços, e é vedada, em qualquer hipótese, a imposição de custos pela autorização para emissão, inclusive na modalidade avulsa. (Lei Complementar nº 123, de 2006, art. 4º, § 3º)
 Art. 108. O MEI que não contratar empregado na forma prevista no art. 105 fica dispensado:
 I - de prestar a informação prevista no inciso IV do art. 32 da Lei nº 8.212, de 1991, no que se refere à remuneração paga ou creditada decorrente do seu trabalho, salvo se presentes outras hipóteses de obrigatoriedade de prestação de informações, na forma estabelecida pela RFB; (Lei Complementar nº 123, de 2006, art. 18-A, § 13, inciso I)
@@ -1743,8 +1799,9 @@ Art. 121. O contencioso administrativo relativo ao Simples Nacional será de com
 [Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
 § 3º No caso de o contribuinte do Simples Nacional exercer atividades sujeitas à incidência do ICMS e do ISS e ser apurada omissão de receita cuja origem não se consiga identificar, o julgamento caberá ao Estado do Município autuante, salvo na hipótese de o lançamento ter sido efetuado pela RFB, caso em que o julgamento caberá à União. (Lei Complementar nº 123, de 2006, art. 39, caput e §§ 2º e 3º)
 § 4º O ente federado que considerar procedente recurso administrativo do contribuinte contra o indeferimento de sua opção deverá registrar a liberação da respectiva pendência em aplicativo próprio, disponível no Portal do Simples Nacional. (Lei Complementar nº 123, de 2006, art. 16, caput e § 6º; art. 39, §§ 5º e 6º)
+§ 4º O ente federado que receber impugnação apresentada pelo contribuinte contra o indeferimento de sua opção deverá registrar imediatamente o seu recebimento em aplicativo próprio disponível no Portal do Simples Nacional e, posteriormente, informar, no mesmo aplicativo, o resultado definitivo do recurso administrativo. (Lei Complementar nº 123, de 2006, art. 16, caput e § 6º; art. 39, §§ 5º e 6º) [Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 24/11/2026)
 § 5º Na hipótese do § 4º, o deferimento da opção será efetuado automaticamente pelo sistema do Simples Nacional caso não haja pendências perante outros entes federados, ou, se houver, após a liberação da última pendência que tenha motivado o indeferimento. (Lei Complementar nº 123, de 2006, art. 16, caput e § 6º; art. 39, §§ 5º e 6º)
-§ 6º Na hipótese de provimento de recurso administrativo relativo à solicitação de opção efetuada antes da implantação do aplicativo a que se referem os §§ 4º e 5º, o ente federado deverá promover a inclusão do contribuinte no Simples Nacional pelo aplicativo de registro de eventos, desde que não restem pendências perante outros entes federados. (Lei Complementar nº 123, de 2006, art. 16, caput e § 6º; art. 39, §§ 5º e 6º)
+§ 6º Na hipótese de provimento de recurso administrativo relativo à solicitação de opção efetuada antes da implantação do aplicativo a que se referem os §§ 4º e 5º, o ente federado deverá promover a inclusão do contribuinte no Simples Nacional pelo aplicativo de registro de eventos, desde que não restem pendências perante outros entes federados. (Lei Complementar nº 123, de 2006, art. 16, caput e § 6º; art. 39, §§ 5º e 6º) [Revogado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 7º O ente federado, independentemente de registro em seus sistemas próprios, deverá registrar, no sistema de controle do contencioso em nível nacional, as fases e os resultados do processo administrativo fiscal relativo ao lançamento por meio do AINF, bem como qualquer outra situação que altere a exigibilidade do crédito tributário por ele cobrado. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 § 8º Os procedimentos para o registro a que se refere o § 7º serão definidos por meio de portaria da Secretaria-Executiva do CGSN. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º) [Incluído(a) pelo(a) Resolução CGSN nº 156, de 29 de setembro de 2020] (vigência desde 05/10/2020)
 § 9º A impugnação relativa à rejeição das declarações transmitidas pelo PGDAS-D nos termos do inciso II do § 2º do art. 39-A, caso tenha por objeto a modificação no valor declarado, terá o mesmo tratamento previsto no caput e no § 1º. (Lei Complementar nº 123, de 2006, art. 39, caput ) [Incluído(a) pelo(a) Resolução CGSN nº 173, de 8 de agosto de 2023] (vigência desde 09/08/2023)
@@ -1834,6 +1891,7 @@ II - os créditos a serem compensados na forma prevista no inciso I devem se ref
 § 5º Os créditos apurados no âmbito do Simples Nacional não poderão ser utilizados para extinção de outros débitos perante as Fazendas Públicas, salvo no caso da compensação de ofício decorrente de deferimento em processo de restituição ou após a exclusão da empresa do Simples Nacional. (Lei Complementar nº 123, de 2006, art. 21, § 10)
 § 6º É vedada a cessão de créditos para extinção de débitos no âmbito do Simples Nacional. (Lei Complementar nº 123, de 2006, art. 21, § 13)
 § 7º Nas hipóteses previstas no § 5º, o ente federado registrará os dados referentes à compensação processada por meio do aplicativo específico do Simples Nacional, a fim de impedir a realização de novas compensações ou restituições do mesmo valor. (Lei Complementar nº 123, de 2006, art. 21, § 5º)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 Seção III
 Disposições Finais
 Art. 132. Serão observadas na restituição e na compensação as seguintes regras:
@@ -1874,8 +1932,12 @@ Art. 138. O crédito tributário gerado no âmbito do Simples Nacional será apu
 I - a hipótese de convênio; (Lei Complementar nº 123, de 2006, art. 41, § 3º)
 II - o crédito tributário decorrente de auto de infração lavrado exclusivamente em face de descumprimento de obrigação acessória; (Lei Complementar nº 123, de 2006, art. 41, § 5º, inciso IV)
 III - o crédito tributário relativo ao ICMS e ao ISS apurado no âmbito do Simei. (Lei Complementar nº 123, de 2006, art. 41, § 5º, inciso V)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 IV - crédito tributário relativo a ICMS ou ISS constituído por Estado, pelo Distrito Federal ou Município, na forma prevista no art. 142. (Lei Complementar nº 123, de 2006, art. 21, § 19; art. 41, §§ 1º e 5º, inciso II)
 IV - crédito tributário relativo a ICMS ou ISS constituído por Estado, pelo Distrito Federal ou por Município, na forma prevista no art. 90-A. (Lei Complementar nº 123, de 2006, art. 21, § 19; art. 41, §§ 1º e 5º, inciso II) [Redação dada pelo(a) Resolução CGSN nº 171, de 26 de outubro de 2022] (vigência desde 27/10/2022)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 § 1º O encaminhamento de crédito tributário para inscrição na DAU pelos Estados, pelo Distrito Federal e Municípios será realizado com a observância dos requisitos previstos no art. 202 do CTN, no art. 2º da Lei nº 6.830, de 22 de setembro de 1980, e, preferencialmente, por meio eletrônico. (Lei Complementar nº 123, de 2006, art. 41, §§ 1º e 2º)
 § 2º A movimentação e o encaminhamento serão realizados via processo administrativo em meio convencional, em caso de impossibilidade de sua realização por meio eletrônico. (Lei Complementar nº 123, de 2006, art. 41, §§ 1º e 2º)
 § 3º A PGFN proporá a forma padronizada de encaminhamento eletrônico ou convencional de crédito para inscrição na DAU, a ser aprovada em ato do CGSN. (Lei Complementar nº 123, de 2006, art. 41, §§ 1º e 2º)
@@ -2021,18 +2083,26 @@ IV - permitir 1 (um) pedido de parcelamento por ano-calendário, desde que o con
 Parágrafo único. O limite de que trata o inciso IV do caput fica alterado para 2 (dois) durante o período previsto para a opção pelo parcelamento de que trata a Lei Complementar nº 162, de 6 de abril de 2018. (Lei Complementar nº 123, de 2006, art. 21, § 15)
 Art. 144-A. A emissão da NFS-e por parte do MEI poderá ocorrer em data anterior à entrada em vigor do art. 106-A, a partir da disponibilização das funcionalidades descritas nos incisos I a III do caput do referido artigo. [Incluído(a) pelo(a) Resolução CGSN nº 169, de 27 de julho de 2022] (vigência desde 29/07/2022)
 Art. 144-B. Enquanto não implementado o Módulo da Administração Tributária no Portal Redesim, a opção pelo Simples Nacional feita por ME ou EPP em início de atividade e a ciência do termo de indeferimento da referida opção deverão ser efetuadas com fundamento no art. 6º, § 5º, e no art. 14, parágrafo único, respectivamente, com redação vigente até a entrada em vigor da Resolução CGSN nº 183, de 26 de setembro de 2025. [Incluído(a) pelo(a) Resolução CGSN nº 184, de 4 de novembro de 2025] (vigência desde 13/10/2025)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
-[Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+Art. 144-C. A ME ou a EPP optante pelo regime de caixa no ano-calendário de 2026 que, em 31 de dezembro de 2026, possua valores não recebidos, ainda que de parcelas não vencidas, relativos à prestação de serviços ou a operações com mercadorias realizadas até essa data, deverá integrá-los à base de cálculo do mês de dezembro de 2026. [Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+§ 1º O posterior recebimento dos valores de que trata o caput não implicará nova inclusão na receita bruta mensal. [Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+§ 2º A devolução, o cancelamento ou o desfazimento, ocorrido a partir de 1º de janeiro de 2027, de operação cuja receita tenha sido tributada até 31 de dezembro de 2026 produzirá, no Simples Nacional, os ajustes relativos ao período de apuração original. [Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+Art. 144-D. Para aplicação do art. 23, § 2º, da Lei Complementar nº 123, de 2006, deverão informar previamente os valores de receita bruta e de folha de salários relativos aos períodos anteriores à data-efeito do ingresso no regime, necessários à formação da RBT12 e da FS12 para determinação da alíquota efetiva aplicável, os seguintes contribuintes: (Lei Complementar nº 123, de 2006, art. 2º, §6º, art. 23, § 2º) [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+I - aqueles cuja opção pelo Simples Nacional produza efeitos em 1º de janeiro de 2027 e que, no ano-calendário de 2026: [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+a) não tenham estado enquadrados no regime; ou [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+b) tenham estado enquadrados no regime em apenas parte do ano-calendário. [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+II - aqueles que passarem a sujeitar-se ao regime do Simples Nacional em 1º de janeiro de 2027 em razão de desenquadramento do Sistema de Recolhimento em Valores Fixos Mensais dos Tributos abrangidos pelo Simples Nacional (Simei) ocorrido no ano-calendário de 2026. [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+§ 1º O disposto na alínea "b" do inciso I não se aplica à empresa em início de atividade que tenha permanecido enquadrada no regime do Simples Nacional desde a data de sua inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ) até o dia 31 de dezembro de 2026. [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+§ 2º As informações de que tratam o caput serão disponibilizadas para conferência e complementação pelo contribuinte no módulo "Receitas Anteriores à Opção" do Programa Gerador do Documento de Arrecadação do Simples Nacional -Declaratório (PGDAS-D), disponível no Portal do Simples Nacional na internet. [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+§ 3º O módulo de que trata o § 2º poderá apresentar pré-preenchidas as informações obtidas dos sistemas administrados pela Secretaria Especial da Receita Federal do Brasil, especialmente da Escrituração Fiscal Digital das Contribuições (EFD-Contribuições), do Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas (eSocial) e de outras bases de dados disponíveis. [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+Art. 144-E. O cumprimento da obrigação de prestar as informações de que trata o art. 144-D observará o seguinte cronograma: [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+I - as informações relativas às competências de dezembro de 2025 a novembro de 2026 deverão ser confirmadas, alteradas ou complementadas até o dia 20 de dezembro de 2026; e [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+II - as informações relativas à competência de dezembro de 2026 deverão ser prestadas até o dia 20 de janeiro de 2027. [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+Parágrafo único. Na hipótese de ausência de manifestação do contribuinte nos prazos previstos nos incisos I e II do caput, serão considerados, para todos os efeitos, inclusive para o cálculo da alíquota efetiva a ser disponibilizada aos emissores de documentos fiscais, os valores constantes do pré-preenchimento realizado pela administração tributária, sem prejuízo da retificação posterior pelo contribuinte e da apuração de diferenças eventualmente devidas. [Incluído(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 24/11/2026)
+Art. 144-F. A ME ou a EPP que tenha sido optante pelo Simples Nacional no ano-calendário de 2026 deverá apresentar, até 31 de março de 2027, por meio do módulo do aplicativo PGDAS-D 2018, a Declaração de Informações Socioeconômicas e Fiscais (Defis) relativa aos fatos ocorridos naquele ano. [Incluído(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 24/11/2026)
+[Incluído(a) pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
+[Incluído(a) pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 CAPÍTULO II
 DISPOSIÇÕES FINAIS
 Seção I
@@ -2127,23 +2197,23 @@ Presidente do Comitê
 ANEXO I
 Alíquotas e Partilha do Simples Nacional - Comércio
 Anexo I [arquivo: Anexo I  .pdf]
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 ANEXO II
 Alíquotas e Partilha do Simples Nacional - Indústria
 Anexo II [arquivo: Anexo II .pdf]
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 ANEXO III
 Alíquotas e Partilha do Simples Nacional - Receitas de locação de bens móveis e de prestação de serviços descritos no inciso III do § 1º do art. 25, e serviços descritos no inciso V quando o fator "r" for igual ou superior a 28%
 Anexo III [arquivo: Anexo III .pdf]
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 ANEXO IV
 Alíquotas e Partilha do Simples Nacional - Receitas decorrentes da prestação de serviços relacionados no inciso IV do § 1º do art. 25
 Anexo IV [arquivo: Anexo IV .pdf]
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 ANEXO V
 Alíquotas e Partilha do Simples Nacional - Receitas de prestação de serviços descritos no inciso V do § 1º do art. 25, quando o fator "r" for inferior a 28%
 Anexo V [arquivo: Anexo V.pdf]
-[Redação dada pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026] (vigência desde 01/01/2027)
+[Redação dada pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026] (vigência desde 01/01/2027)
 ANEXO VI
 Códigos previstos na CNAE impeditivos ao Simples Nacional
 Anexo VI [arquivo: Anexo VI.pdf]

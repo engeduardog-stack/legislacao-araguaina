@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "5"
 paginas_pdf: "1-1"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 5º Para fins de inscrição no CNPJ, considera-se estabelecimento o local privado ou público, edificado ou não, móvel ou imóvel, próprio ou de

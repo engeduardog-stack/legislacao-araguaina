@@ -4,7 +4,7 @@ sigla: DOM3176
 artigo: "16-C"
 paginas_pdf: "3-3"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 16-C Fica concedido desconto de 50% (cinquenta por

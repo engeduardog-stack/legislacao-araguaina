@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "4"
 paginas_pdf: "1-1"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 4º Todas as entidades domiciliadas no Brasil estão obrigadas a se inscrever no CNPJ, bem como cada um de seus estabelecimentos

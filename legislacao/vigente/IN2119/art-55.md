@@ -4,7 +4,7 @@ sigla: IN2119
 artigo: "55"
 paginas_pdf: "11-12"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 55. São obrigadas a prestar informações sobre beneficiários finais as entidades ou arranjos legais (trusts) domiciliados no exterior que sejam

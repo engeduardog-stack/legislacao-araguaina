@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "55"
 paginas_pdf: "18-18"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 55. As sociedades civis de prestação de serviços profissionais relativos ao exercício de profissão legalmente

@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "34"
 paginas_pdf: "13-13"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 34. São também passíveis de exame os documentos do sujeito passivo, mantidos em arquivos magnéticos ou

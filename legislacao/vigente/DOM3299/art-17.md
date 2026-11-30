@@ -4,7 +4,7 @@ sigla: DOM3299
 artigo: "17"
 paginas_pdf: "8-8"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 17. A constituição do Conselho Municipal da Habitação será feita no

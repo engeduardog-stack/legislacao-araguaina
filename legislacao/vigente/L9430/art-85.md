@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "85"
 paginas_pdf: "29-29"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 85. Ficam sujeitos ao imposto de renda na fonte, à alíquota de quinze por cento, os rendimentos recebidos por

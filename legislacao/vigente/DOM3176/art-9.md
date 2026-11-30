@@ -4,7 +4,7 @@ sigla: DOM3176
 artigo: "9"
 paginas_pdf: "5-5"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 9º O requerimento da isenção prevista nos artigos 6º, 7º e 8º deverá ser

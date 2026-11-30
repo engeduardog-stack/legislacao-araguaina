@@ -4,7 +4,7 @@ sigla: LCM188
 artigo: "10"
 paginas_pdf: "1-1"
 situacao: vigente, altera a Lei 2.495. Parcialmente alterada pela LCM 211/2025
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art.10 (...)

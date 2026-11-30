@@ -31,6 +31,8 @@ https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/92278
 [Alterado(a) pelo(a) Resolução CGSN nº 191, de 4 de agosto de 2026]
 [Alterado(a) pelo(a) Resolução CGSN nº 190, de 4 de agosto de 2026]
 [Alterado(a) pelo(a) Resolução CGSN nº 195, de 21 de outubro de 2026]
+[Alterado(a) pelo(a) Resolução CGSN nº 196, de 16 de novembro de 2026]
+[Alterado(a) pelo(a) Resolução CGSN nº 198, de 16 de novembro de 2026]
 Dispõe sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional).
 O Comitê Gestor do Simples Nacional, no exercício das competências que lhe conferem a Lei Complementar nº 123, de 14 de dezembro de 2006, o Decreto nº 6.038, de 7 de fevereiro de 2007, e o Regimento Interno aprovado pela Resolução CGSN nº 1, de 19 de março de 2007, resolve:
 Art. 1º Esta Resolução dispõe sobre o Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), e dá outras providências. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
@@ -1144,7 +1146,6 @@ Seção IV
 Da Contratação de Empregado
 Art. 105. O MEI poderá contratar um único empregado que receba exclusivamente 1 (um) salário mínimo previsto em lei federal ou estadual ou o piso salarial da categoria profissional, definido em lei federal ou por convenção coletiva da categoria. (Lei Complementar nº 123, de 2006, art. 18-C)
 § 1º Na hipótese referida no caput, o MEI: (Lei Complementar nº 123, de 2006, art. 18-C, § 1º)
-§ 1º O MEI fica dispensado:
 I - deverá reter e recolher a contribuição previdenciária devida pelo segurado a seu serviço, na forma estabelecida pela lei, observados prazo e condições estabelecidos pela RFB;
 II - ficará obrigado a prestar informações relativas ao segurado a seu serviço, e deve cumprir o disposto no inciso IV do art. 32 da Lei nº 8.212, de 1991;
 III - estará sujeito ao recolhimento da CPP para a Seguridade Social, a cargo da pessoa jurídica, de que trata o art. 22 da Lei nº 8.212, de 1991, calculada à alíquota de 3% (três por cento) sobre o salário de contribuição previsto no caput.

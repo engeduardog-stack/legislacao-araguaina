@@ -6,7 +6,7 @@ grupo: legislacao-vigente
 origem: "Urbanismo e Uso do Solo\Diario Oficial 1420 de 03-10-2017 - publicacao da LC 051-2017 Plano Diretor.pdf"
 paginas: 22
 artigos: 128
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 # DOM 1.420, 03/10/2017 (publicação da LC 051/2017, Plano Diretor) (DOM1420)

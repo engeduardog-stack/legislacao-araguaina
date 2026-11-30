@@ -4,7 +4,7 @@ sigla: L9430
 artigo: "12"
 paginas_pdf: "5-6"
 situacao: vigente (trecho RISCADO NO PDF = redação antiga)
-extraido_em: 2026-11-24
+extraido_em: 2026-11-30
 ---
 
 Art. 12. Deverá ser computado na determinação do lucro real o montante dos créditos deduzidos que tenham sido
