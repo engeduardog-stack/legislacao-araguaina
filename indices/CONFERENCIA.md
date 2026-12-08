@@ -1,4 +1,4 @@
-# Conferência dos índices oficiais (coletado em 2026-11-30)
+# Conferência dos índices oficiais (coletado em 2026-12-08)
 
 - IPCA: IBGE 562 meses (198001 a 202610); BCB 382 meses; divergências: nenhuma.
 - INPC: IBGE 571 meses; divergências com BCB: nenhuma.
